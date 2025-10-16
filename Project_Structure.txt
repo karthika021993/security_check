@@ -1,0 +1,27 @@
+SecureCheck/
+├── data/
+│   └── traffic_stops.xlsx
+├── database/
+│   ├── schema.sql
+│   └── queries.py
+├── src/
+│   ├── __init__.py
+│   ├── etl_pipeline.py
+│   ├── database_handler.py
+│   ├── auth_manager.py
+│   └── analytics.py
+├── dashboard/
+│   ├── __init__.py
+│   ├── home.py
+│   ├── logs.py
+│   ├── analytics.py
+│   └── admin.py
+├── config/
+│   └── settings.py
+├── utils/
+│   ├── __init__.py
+│   └── helpers.py
+├── requirements.txt
+├── main.py
+|-- initialize_db.py
+└── README.md

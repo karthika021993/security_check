@@ -1,0 +1,10 @@
+streamlit
+pandas
+sqlalchemy
+plotly
+mysql-connector-python
+psycopg2-binary
+openpyxl
+cryptography
+python-dotenv
+streamlit-authenticator

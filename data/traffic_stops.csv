@@ -1,0 +1,1001 @@
+stop_date,stop_time,country_name,driver_gender,driver_age,driver_age_raw,driver_race,violation,violation_raw,search_conducted,search_type,stop_outcome,is_arrested,stop_duration,drugs_related_stop
+2025-06-23,12:46,USA,M,56,28,White,DUI,DUI,False,Consent,Citation,False,0-15 Min,False
+2024-12-17,17:01,USA,M,69,38,White,DUI,Red light,False,Probable Cause,Citation,False,0-15 Min,False
+2025-04-25,18:56,Canada,M,46,43,Black,Speeding,Red light,False,Consent,Warning,True,0-15 Min,False
+2025-10-15,09:47,Australia,M,32,42,White,Speeding,Speeding,False,Probable Cause,Warning,False,0-15 Min,True
+2025-01-04,23:06,USA,M,60,39,Black,Seat belt,Red light,False,Probable Cause,Warning,False,30+ Min,False
+2025-10-14,21:18,UK,F,25,76,Black,Seat belt,DUI,False,Probable Cause,Citation,True,0-15 Min,False
+2025-07-03,06:59,USA,M,78,44,White,Speeding,Equipment,False,,Warning,False,16-30 Min,False
+2025-09-20,00:11,USA,F,38,66,White,Seat belt,Red light,False,Probable Cause,Arrest,False,16-30 Min,False
+2024-10-27,14:36,USA,F,56,30,Black,Red light,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-03-30,17:21,USA,M,75,50,White,Seat belt,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2025-09-14,22:55,USA,M,36,51,Asian,Red light,Speeding,False,Probable Cause,Warning,False,16-30 Min,False
+2025-03-25,13:52,USA,F,40,58,Black,Red light,Equipment,False,,Citation,False,16-30 Min,False
+2025-07-27,21:14,Canada,M,28,52,White,Speeding,Speeding,False,,Citation,False,0-15 Min,False
+2025-05-28,18:58,USA,M,28,18,White,Speeding,Seat belt,False,Probable Cause,Arrest,False,0-15 Min,False
+2025-09-07,18:37,Canada,M,41,38,Black,DUI,DUI,False,Probable Cause,Warning,False,30+ Min,False
+2025-07-01,23:30,UK,M,70,65,White,DUI,Speeding,True,Probable Cause,Warning,False,0-15 Min,False
+2024-12-08,18:50,USA,M,53,72,White,DUI,DUI,True,Warrant,Citation,False,16-30 Min,False
+2024-11-26,03:00,USA,F,57,23,White,Equipment,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-07-08,00:45,Australia,M,41,45,White,Equipment,DUI,False,Warrant,Warning,False,0-15 Min,False
+2025-03-21,01:42,Canada,F,20,34,White,DUI,Seat belt,True,Consent,Warning,False,0-15 Min,False
+2025-04-28,12:13,USA,F,39,22,White,Equipment,Speeding,True,Probable Cause,Warning,False,16-30 Min,False
+2025-01-09,23:01,UK,F,70,48,White,DUI,Speeding,True,Consent,Citation,True,0-15 Min,False
+2025-05-05,11:17,USA,F,19,22,Hispanic,Seat belt,Red light,True,,Citation,False,16-30 Min,False
+2025-08-21,00:03,Canada,F,41,55,White,DUI,Red light,True,,Warning,False,0-15 Min,False
+2025-05-08,12:28,Canada,M,61,20,White,DUI,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-08-27,18:35,UK,M,47,70,White,Equipment,Red light,False,Probable Cause,Citation,False,0-15 Min,False
+2024-12-06,01:46,USA,M,55,40,White,Seat belt,DUI,False,,Warning,False,16-30 Min,False
+2024-12-02,20:09,USA,M,19,54,Black,Speeding,Seat belt,False,,Warning,False,16-30 Min,False
+2025-08-15,10:58,USA,M,77,70,Hispanic,Speeding,Speeding,True,,Warning,False,0-15 Min,False
+2024-12-28,16:34,Canada,M,38,54,White,Red light,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-09-08,13:50,USA,F,50,27,White,Red light,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2025-04-29,13:26,USA,F,29,27,Hispanic,DUI,Equipment,False,,Citation,False,0-15 Min,False
+2025-05-29,06:50,Canada,F,75,36,White,Seat belt,DUI,True,Consent,Warning,False,0-15 Min,False
+2025-01-04,05:36,USA,M,39,34,White,Speeding,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2024-10-26,03:38,USA,F,78,38,Hispanic,Seat belt,Speeding,False,Probable Cause,Citation,False,0-15 Min,False
+2025-04-21,06:04,UK,M,61,31,White,Seat belt,Seat belt,False,Probable Cause,Warning,False,0-15 Min,False
+2025-03-09,17:22,USA,F,42,26,White,Red light,DUI,False,,Warning,False,16-30 Min,False
+2024-11-14,21:01,Canada,M,66,63,Asian,DUI,Seat belt,False,Consent,Warning,True,0-15 Min,False
+2024-11-24,04:54,USA,F,44,18,White,Red light,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-09-09,12:20,USA,M,76,68,White,DUI,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-04-07,01:46,UK,M,59,62,White,Seat belt,Seat belt,True,Consent,Citation,False,0-15 Min,True
+2025-01-11,19:09,Canada,F,45,30,White,Speeding,Seat belt,True,Probable Cause,Warning,False,30+ Min,False
+2025-06-08,16:46,USA,M,77,21,White,Red light,Seat belt,False,Warrant,Arrest,False,16-30 Min,False
+2025-08-15,03:54,USA,F,33,79,White,DUI,Red light,True,Probable Cause,Citation,False,0-15 Min,False
+2025-01-07,14:12,USA,F,32,18,White,Equipment,Equipment,False,,Warning,False,0-15 Min,False
+2025-09-19,15:43,USA,M,79,66,White,Speeding,DUI,False,Consent,Citation,False,0-15 Min,False
+2024-11-17,01:58,USA,M,79,57,White,Equipment,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-04-09,06:46,USA,M,64,49,White,DUI,DUI,False,Probable Cause,Citation,True,0-15 Min,True
+2025-03-22,22:15,USA,M,79,51,White,Seat belt,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-04-26,18:24,USA,F,68,45,Black,DUI,Speeding,False,,Arrest,False,0-15 Min,False
+2024-12-10,11:54,UK,F,61,48,Asian,DUI,Equipment,False,Probable Cause,Arrest,False,0-15 Min,False
+2025-05-19,20:57,Canada,M,72,25,White,Red light,Speeding,False,Probable Cause,Warning,False,16-30 Min,False
+2025-04-22,09:55,Canada,M,69,56,White,Red light,DUI,False,Warrant,Warning,False,0-15 Min,False
+2025-01-12,13:26,USA,M,74,43,Black,Seat belt,Speeding,False,,Warning,False,0-15 Min,False
+2025-04-09,21:54,UK,M,20,75,Hispanic,Equipment,Speeding,True,,Warning,False,16-30 Min,False
+2025-08-12,10:33,USA,M,54,51,Black,Equipment,Red light,False,,Citation,True,0-15 Min,False
+2025-06-02,07:11,USA,M,68,71,White,Speeding,Equipment,False,Warrant,Warning,False,16-30 Min,False
+2025-07-30,13:11,Canada,F,24,71,Black,Equipment,Seat belt,False,,Citation,False,0-15 Min,False
+2025-09-01,03:46,Canada,M,38,20,Black,Seat belt,Speeding,False,Probable Cause,Warning,False,16-30 Min,False
+2024-10-24,15:32,USA,M,26,76,Hispanic,Red light,Speeding,True,Warrant,Warning,True,0-15 Min,False
+2024-11-21,13:08,USA,M,56,67,Asian,Red light,Equipment,True,,Citation,False,16-30 Min,False
+2024-12-26,02:50,UK,M,35,29,Hispanic,Seat belt,Speeding,False,Warrant,Warning,False,0-15 Min,False
+2025-03-31,09:59,USA,F,21,18,White,Seat belt,Speeding,True,Probable Cause,Citation,False,0-15 Min,False
+2025-10-11,05:49,Canada,M,42,71,White,Speeding,DUI,False,Probable Cause,Citation,False,16-30 Min,False
+2024-12-15,23:25,USA,M,77,61,Black,Equipment,Seat belt,False,Warrant,Warning,False,0-15 Min,False
+2024-10-21,14:46,USA,M,31,22,Hispanic,DUI,Red light,False,Consent,Arrest,False,16-30 Min,False
+2025-08-22,04:19,USA,M,67,47,Hispanic,Equipment,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2025-02-01,01:34,Canada,F,75,47,White,Seat belt,Equipment,False,Consent,Arrest,False,16-30 Min,False
+2025-03-23,10:00,USA,M,26,76,Black,DUI,DUI,False,,Citation,False,0-15 Min,False
+2025-08-28,00:22,UK,M,43,74,Black,DUI,Seat belt,False,,Warning,False,16-30 Min,False
+2025-08-24,18:24,Canada,F,70,34,White,Speeding,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-03-14,12:06,Canada,M,19,65,White,Seat belt,Red light,False,,Warning,False,0-15 Min,False
+2025-03-09,03:33,Australia,F,37,64,White,DUI,Speeding,False,Probable Cause,Citation,False,0-15 Min,False
+2025-07-18,11:41,USA,M,45,40,White,DUI,Seat belt,False,,Warning,False,0-15 Min,False
+2024-12-25,23:16,Canada,M,64,32,White,Speeding,DUI,False,Consent,Citation,False,0-15 Min,False
+2025-03-05,06:55,USA,M,77,54,White,DUI,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2025-01-30,23:32,USA,F,24,38,White,Red light,Speeding,False,Probable Cause,Arrest,False,0-15 Min,False
+2025-06-15,12:10,USA,F,61,31,White,Equipment,Red light,False,,Warning,True,16-30 Min,False
+2024-10-26,23:06,USA,F,78,19,Black,DUI,DUI,False,Consent,Arrest,False,0-15 Min,False
+2025-03-14,10:19,Australia,M,25,28,White,Equipment,Seat belt,True,Probable Cause,Warning,False,16-30 Min,False
+2024-10-16,20:22,USA,M,64,68,Hispanic,Speeding,DUI,False,Consent,Citation,False,0-15 Min,False
+2025-01-29,06:59,Canada,F,52,56,Black,Speeding,Seat belt,False,,Citation,False,30+ Min,False
+2025-03-19,17:37,UK,F,31,55,Hispanic,Seat belt,DUI,False,Consent,Citation,False,16-30 Min,False
+2024-11-06,16:23,UK,F,34,77,White,Equipment,Equipment,False,Probable Cause,Citation,False,0-15 Min,True
+2024-11-05,03:17,UK,F,53,51,White,Red light,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2024-11-25,11:28,Australia,M,67,55,Black,Speeding,Red light,False,Probable Cause,Citation,False,0-15 Min,True
+2025-06-16,00:13,UK,M,57,67,Hispanic,Seat belt,Red light,True,,Citation,False,0-15 Min,False
+2025-03-30,19:42,UK,F,21,51,Black,Seat belt,Red light,False,,Citation,False,16-30 Min,False
+2024-11-06,13:53,Canada,F,19,35,Black,Equipment,Speeding,True,Probable Cause,Citation,False,0-15 Min,False
+2025-06-26,23:00,USA,M,79,47,White,DUI,Equipment,False,Warrant,Warning,False,0-15 Min,False
+2025-04-17,08:25,Canada,M,23,32,White,DUI,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-02-14,15:03,USA,M,71,44,White,Equipment,Seat belt,False,Consent,Warning,False,16-30 Min,False
+2024-12-07,05:53,USA,F,59,68,White,Red light,Seat belt,False,,Citation,False,0-15 Min,False
+2025-03-23,23:26,USA,M,21,51,White,Speeding,Speeding,False,,Warning,False,30+ Min,False
+2025-10-14,12:42,USA,M,71,69,White,Speeding,Seat belt,True,Probable Cause,Warning,False,16-30 Min,False
+2024-11-07,17:25,USA,F,46,74,Black,Speeding,Equipment,False,,Arrest,False,0-15 Min,False
+2025-01-17,18:14,Canada,M,35,55,White,Seat belt,Equipment,True,Consent,Warning,False,0-15 Min,False
+2025-08-23,05:00,Canada,M,43,50,Black,Speeding,Speeding,False,Consent,Citation,False,0-15 Min,False
+2025-09-28,09:54,USA,M,61,41,White,Seat belt,Red light,False,Consent,Citation,True,0-15 Min,False
+2024-11-13,15:58,UK,F,51,32,White,Equipment,Equipment,True,Consent,Citation,True,0-15 Min,False
+2024-11-17,21:03,USA,M,27,77,White,Equipment,Red light,False,Consent,Citation,False,16-30 Min,False
+2025-10-07,03:15,UK,M,79,47,White,DUI,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-05-02,20:16,USA,M,53,72,White,Speeding,Red light,True,Probable Cause,Warning,False,0-15 Min,False
+2025-07-18,02:10,USA,F,31,59,White,Equipment,Seat belt,False,,Warning,False,0-15 Min,False
+2025-10-12,18:28,USA,M,48,68,White,DUI,Red light,False,Warrant,Warning,False,0-15 Min,False
+2025-05-25,06:32,UK,M,65,34,White,Speeding,Speeding,False,Probable Cause,Warning,False,16-30 Min,False
+2025-08-18,00:37,USA,F,32,22,Black,Equipment,Red light,False,Probable Cause,Citation,False,0-15 Min,False
+2025-06-17,23:05,USA,M,25,46,White,Seat belt,Equipment,False,,Citation,False,0-15 Min,False
+2025-07-02,21:34,Australia,F,31,21,White,Speeding,DUI,False,Consent,Warning,False,0-15 Min,False
+2025-01-12,21:54,USA,M,40,27,Asian,Red light,Equipment,False,Probable Cause,Citation,False,0-15 Min,False
+2024-11-05,22:26,USA,F,77,73,Asian,Red light,Speeding,False,,Citation,False,0-15 Min,False
+2025-09-16,06:45,Canada,M,74,34,Hispanic,Speeding,Equipment,False,Probable Cause,Citation,False,16-30 Min,False
+2025-07-25,03:28,UK,M,79,27,White,Speeding,Speeding,False,,Warning,False,0-15 Min,False
+2025-10-06,12:48,Canada,M,57,34,Hispanic,DUI,Speeding,False,Probable Cause,Warning,False,0-15 Min,True
+2025-03-07,08:34,USA,F,38,77,White,DUI,Red light,True,Warrant,Warning,False,16-30 Min,False
+2025-06-13,20:56,USA,M,33,37,White,Speeding,Red light,True,Probable Cause,Arrest,False,0-15 Min,False
+2025-06-13,14:05,UK,M,62,41,Hispanic,Seat belt,Equipment,False,Probable Cause,Citation,False,16-30 Min,False
+2025-02-02,22:07,UK,M,35,22,White,Speeding,Equipment,False,Consent,Citation,False,0-15 Min,False
+2024-12-20,08:00,Australia,F,64,51,Black,Equipment,Seat belt,False,Consent,Citation,False,16-30 Min,False
+2024-11-13,07:02,USA,M,70,23,White,Equipment,Red light,True,Consent,Warning,True,0-15 Min,False
+2025-10-05,16:53,USA,F,41,70,White,Red light,Speeding,False,Warrant,Citation,False,16-30 Min,False
+2025-07-15,13:49,USA,F,43,19,White,Equipment,Equipment,True,Consent,Warning,False,0-15 Min,False
+2025-02-09,13:18,UK,M,42,30,Black,DUI,Equipment,False,,Citation,False,0-15 Min,False
+2025-09-18,09:39,Canada,M,77,79,White,Speeding,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2024-11-13,14:53,USA,M,77,60,Black,Speeding,Equipment,False,,Warning,False,0-15 Min,False
+2024-12-14,22:57,USA,F,77,60,Black,Equipment,Equipment,False,,Citation,False,16-30 Min,False
+2025-04-08,07:29,Canada,M,62,65,White,Equipment,Seat belt,True,,Warning,False,0-15 Min,False
+2024-12-08,01:23,Australia,M,58,28,White,Equipment,Seat belt,False,Probable Cause,Warning,False,16-30 Min,False
+2025-09-26,11:38,Canada,M,46,68,White,DUI,Speeding,False,Probable Cause,Citation,False,0-15 Min,False
+2025-08-20,23:12,Canada,M,32,64,White,DUI,Speeding,False,,Warning,False,16-30 Min,False
+2025-09-12,11:07,USA,M,62,74,Hispanic,DUI,Red light,True,Consent,Warning,False,0-15 Min,False
+2024-11-03,16:40,USA,M,18,40,White,Seat belt,Red light,False,Consent,Warning,False,0-15 Min,True
+2025-05-02,23:41,USA,M,42,72,Hispanic,Red light,Speeding,False,Consent,Warning,True,0-15 Min,False
+2025-09-17,03:05,USA,F,24,33,Black,Speeding,Speeding,False,Consent,Arrest,False,0-15 Min,False
+2025-04-11,09:07,Australia,M,26,48,White,DUI,Red light,True,,Citation,False,0-15 Min,False
+2024-12-13,13:08,UK,M,41,28,Black,DUI,Speeding,True,,Citation,False,0-15 Min,True
+2025-02-03,11:56,UK,F,18,71,Hispanic,Speeding,Seat belt,False,,Warning,True,0-15 Min,False
+2024-10-28,04:59,Canada,M,61,33,Black,Equipment,Equipment,False,Consent,Citation,False,0-15 Min,False
+2024-12-04,11:59,USA,M,25,25,White,Seat belt,Red light,True,Consent,Citation,False,0-15 Min,False
+2025-04-23,20:21,USA,F,41,21,Black,DUI,Seat belt,False,Probable Cause,Warning,False,0-15 Min,False
+2025-07-01,22:15,USA,M,28,57,White,DUI,Red light,True,,Citation,False,0-15 Min,False
+2025-02-10,22:47,USA,F,68,21,White,Equipment,Red light,False,Probable Cause,Citation,True,30+ Min,False
+2025-06-25,20:56,USA,M,34,73,Hispanic,Equipment,Equipment,True,,Warning,True,0-15 Min,False
+2025-09-07,15:39,USA,M,25,42,White,Seat belt,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-02-25,12:08,UK,M,52,20,White,DUI,Speeding,True,,Citation,False,0-15 Min,False
+2024-11-01,14:09,UK,M,52,49,White,Seat belt,Red light,False,Consent,Warning,False,16-30 Min,False
+2025-01-23,06:17,USA,F,50,20,Asian,Seat belt,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-05-29,12:28,USA,M,76,44,White,Red light,Speeding,False,Probable Cause,Warning,True,0-15 Min,True
+2025-06-15,09:32,USA,M,22,46,Black,Speeding,Equipment,True,Consent,Citation,False,0-15 Min,False
+2025-07-22,07:12,Canada,F,59,49,Hispanic,DUI,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2024-12-25,17:47,Canada,F,56,67,Black,Speeding,DUI,False,Consent,Warning,False,16-30 Min,False
+2025-02-14,20:59,USA,M,75,78,White,Seat belt,Equipment,True,Probable Cause,Citation,False,0-15 Min,False
+2025-03-27,08:18,Canada,F,58,75,Hispanic,DUI,Red light,False,,Citation,False,30+ Min,False
+2025-05-11,17:21,USA,F,45,68,Black,DUI,Equipment,False,,Citation,False,0-15 Min,False
+2025-09-05,14:30,USA,M,24,36,White,Red light,DUI,True,Probable Cause,Warning,True,0-15 Min,False
+2024-11-13,01:55,UK,F,26,38,White,Equipment,Red light,False,Consent,Citation,False,16-30 Min,False
+2025-08-08,18:07,USA,M,25,22,White,Red light,Red light,False,Warrant,Warning,False,0-15 Min,False
+2025-08-17,10:11,USA,M,29,35,White,Equipment,Speeding,False,,Warning,False,30+ Min,False
+2024-10-24,11:05,USA,F,51,45,Black,DUI,DUI,True,,Citation,True,0-15 Min,False
+2025-08-23,10:26,USA,M,50,59,Black,DUI,Seat belt,True,Consent,Warning,False,16-30 Min,False
+2025-08-10,18:16,USA,F,65,78,White,Seat belt,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-02-06,02:49,USA,M,72,39,White,Equipment,DUI,False,Warrant,Citation,False,16-30 Min,False
+2025-01-16,14:30,USA,M,40,38,Asian,DUI,Equipment,False,,Citation,False,0-15 Min,False
+2025-09-09,05:55,USA,F,79,23,Asian,Speeding,Red light,False,,Citation,False,16-30 Min,False
+2025-06-13,01:40,USA,M,41,18,White,DUI,Seat belt,False,Warrant,Warning,False,16-30 Min,False
+2024-11-03,03:00,USA,M,54,22,Hispanic,Seat belt,Seat belt,False,,Citation,False,16-30 Min,False
+2024-11-17,14:22,USA,F,52,58,Black,Equipment,Equipment,False,Consent,Citation,False,16-30 Min,False
+2024-11-26,20:20,UK,F,61,29,Hispanic,Equipment,Equipment,True,Consent,Citation,False,0-15 Min,False
+2025-09-03,21:40,Canada,M,57,43,Black,Red light,DUI,False,Probable Cause,Warning,True,0-15 Min,False
+2025-02-14,12:16,USA,M,39,63,White,Equipment,Red light,False,Consent,Warning,False,16-30 Min,False
+2025-02-21,18:38,USA,F,44,51,White,Speeding,Speeding,False,Probable Cause,Warning,True,0-15 Min,False
+2025-01-06,06:42,Canada,M,52,66,White,Equipment,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2024-12-18,04:27,Canada,M,18,31,Hispanic,Seat belt,Red light,True,,Warning,False,0-15 Min,False
+2025-02-11,00:14,USA,M,52,43,White,Seat belt,DUI,True,Probable Cause,Citation,False,0-15 Min,False
+2025-01-23,12:13,USA,F,54,62,White,Speeding,Equipment,False,Warrant,Warning,False,0-15 Min,True
+2024-12-30,22:27,Canada,M,64,44,White,Seat belt,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-02-23,11:27,Canada,M,31,26,Black,Equipment,Red light,True,,Citation,False,16-30 Min,False
+2024-12-10,06:01,UK,M,20,43,White,Red light,Seat belt,False,Consent,Warning,False,0-15 Min,False
+2025-07-13,06:28,Canada,F,18,74,White,Speeding,Speeding,False,Warrant,Citation,False,16-30 Min,False
+2025-01-11,10:58,USA,M,22,64,White,Red light,Seat belt,False,Probable Cause,Warning,False,0-15 Min,False
+2024-11-17,18:46,Australia,F,43,74,White,DUI,Seat belt,False,,Citation,False,0-15 Min,False
+2025-05-24,00:50,USA,F,72,39,Hispanic,Red light,Red light,False,Consent,Citation,False,0-15 Min,False
+2025-03-04,18:37,USA,F,31,64,White,Speeding,Equipment,False,Warrant,Warning,False,0-15 Min,False
+2025-02-14,16:55,UK,M,56,73,White,Red light,Speeding,False,,Warning,False,0-15 Min,False
+2025-01-26,19:19,USA,M,44,47,Asian,Seat belt,DUI,True,Consent,Warning,False,0-15 Min,False
+2025-01-28,23:37,USA,M,26,60,White,Seat belt,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-06-14,02:06,USA,F,32,65,Black,Speeding,Equipment,False,Warrant,Citation,False,0-15 Min,False
+2024-11-01,07:37,Canada,F,32,78,White,Red light,Seat belt,True,,Warning,True,0-15 Min,False
+2024-11-30,13:25,Canada,M,43,34,Black,Equipment,Red light,False,Consent,Citation,False,16-30 Min,False
+2025-01-06,02:19,Australia,M,59,43,Black,Equipment,DUI,False,Consent,Citation,True,0-15 Min,False
+2025-10-09,20:45,USA,M,77,53,White,DUI,Speeding,False,,Warning,False,0-15 Min,False
+2024-11-21,08:44,UK,F,30,18,Hispanic,Speeding,DUI,False,Probable Cause,Warning,False,0-15 Min,False
+2025-04-18,03:31,USA,M,68,25,White,Seat belt,Seat belt,False,Warrant,Citation,False,0-15 Min,False
+2025-06-08,14:16,UK,M,49,66,White,Speeding,Seat belt,False,Probable Cause,Arrest,True,0-15 Min,False
+2025-04-12,22:31,Canada,F,56,52,White,Speeding,DUI,False,Warrant,Warning,False,0-15 Min,False
+2025-04-15,13:49,USA,M,66,78,Black,Seat belt,Seat belt,False,Probable Cause,Warning,False,16-30 Min,False
+2025-04-23,00:06,USA,M,69,69,White,Red light,DUI,False,Probable Cause,Warning,False,0-15 Min,False
+2025-08-12,12:59,UK,F,78,32,Asian,Seat belt,Equipment,False,Consent,Warning,True,16-30 Min,False
+2025-03-30,03:44,UK,M,49,64,Black,Speeding,DUI,False,Consent,Warning,False,0-15 Min,False
+2025-08-25,10:30,UK,M,21,73,White,Red light,DUI,False,,Citation,False,0-15 Min,False
+2025-08-10,20:15,USA,M,47,39,Hispanic,Equipment,Speeding,False,Warrant,Warning,False,0-15 Min,False
+2025-06-09,16:12,UK,M,54,31,Black,Speeding,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-07-22,10:40,USA,M,40,43,White,Red light,Red light,False,Consent,Citation,False,0-15 Min,False
+2025-06-30,19:18,USA,M,56,45,White,Equipment,Speeding,False,,Citation,False,0-15 Min,False
+2025-03-18,16:52,USA,M,62,40,White,Red light,Speeding,True,Probable Cause,Warning,False,16-30 Min,False
+2024-12-13,14:59,USA,M,32,31,White,DUI,Speeding,False,,Warning,False,0-15 Min,False
+2025-10-14,22:58,USA,M,60,41,White,Red light,Red light,True,Probable Cause,Citation,False,0-15 Min,False
+2025-07-29,18:58,Australia,F,46,19,White,Seat belt,DUI,True,Warrant,Arrest,False,0-15 Min,False
+2025-01-08,05:55,USA,F,53,62,White,DUI,Equipment,False,Warrant,Warning,False,0-15 Min,False
+2025-09-12,00:46,Australia,M,30,43,White,Speeding,Speeding,False,Consent,Warning,False,0-15 Min,False
+2025-05-24,22:31,USA,M,49,31,White,Seat belt,Speeding,True,Consent,Arrest,False,16-30 Min,False
+2024-11-14,04:17,USA,M,24,76,White,Red light,Speeding,False,,Warning,False,0-15 Min,False
+2025-03-18,19:53,USA,F,76,73,Hispanic,Speeding,Seat belt,False,Warrant,Warning,False,0-15 Min,False
+2025-08-09,11:50,USA,F,68,68,White,DUI,Equipment,False,Probable Cause,Citation,False,0-15 Min,False
+2024-11-02,22:02,USA,M,39,24,Black,Red light,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-06-11,04:46,Canada,M,45,20,Hispanic,DUI,Seat belt,True,Probable Cause,Warning,False,0-15 Min,True
+2025-05-15,09:56,USA,M,19,64,White,Speeding,Red light,False,,Warning,False,0-15 Min,False
+2025-01-17,03:05,Canada,F,59,40,White,Red light,Equipment,True,Consent,Warning,True,30+ Min,False
+2025-08-19,06:58,USA,F,62,63,White,Seat belt,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-03-03,23:22,UK,F,79,60,Asian,Speeding,Red light,False,Consent,Warning,True,0-15 Min,False
+2024-11-29,20:11,UK,M,74,64,Hispanic,Seat belt,Equipment,False,Consent,Warning,False,16-30 Min,False
+2024-11-29,22:02,UK,M,70,77,White,DUI,Seat belt,False,,Warning,True,0-15 Min,False
+2024-12-14,12:12,Canada,M,23,62,White,Equipment,Equipment,False,Consent,Warning,False,30+ Min,False
+2025-09-05,20:24,USA,M,45,35,White,Equipment,DUI,True,Consent,Warning,True,0-15 Min,False
+2025-09-30,22:36,USA,M,45,75,Hispanic,Speeding,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-01-19,17:12,USA,F,61,55,White,Seat belt,Equipment,False,,Warning,False,0-15 Min,False
+2024-11-07,14:34,USA,M,61,52,Hispanic,Equipment,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-06-03,10:31,USA,F,37,68,Hispanic,Equipment,Seat belt,False,,Citation,False,16-30 Min,False
+2025-02-04,06:40,USA,M,47,32,Black,Seat belt,Equipment,False,Consent,Citation,False,0-15 Min,False
+2025-04-17,05:07,USA,M,79,42,White,Speeding,Speeding,True,,Arrest,False,0-15 Min,False
+2025-07-31,19:20,Australia,M,28,72,Hispanic,DUI,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2025-09-14,06:31,USA,M,75,54,White,DUI,Seat belt,False,Warrant,Citation,False,16-30 Min,False
+2024-11-20,21:00,Canada,F,72,45,White,Equipment,Seat belt,False,Warrant,Arrest,False,0-15 Min,False
+2025-08-18,05:26,Canada,M,45,27,White,Speeding,Equipment,False,Warrant,Citation,False,0-15 Min,False
+2025-09-26,22:57,Australia,M,42,56,White,Red light,Equipment,False,Consent,Citation,False,0-15 Min,False
+2025-06-24,11:23,Canada,M,56,74,Hispanic,Seat belt,DUI,False,Consent,Warning,False,16-30 Min,False
+2025-08-12,21:46,Canada,F,79,34,White,Seat belt,Seat belt,False,,Arrest,False,16-30 Min,False
+2025-10-06,16:54,Canada,M,50,56,Black,Equipment,Speeding,False,,Citation,False,0-15 Min,False
+2025-09-11,19:13,USA,M,18,39,Black,Equipment,Red light,False,Probable Cause,Arrest,False,0-15 Min,False
+2025-04-20,09:35,USA,F,74,43,Hispanic,Equipment,Equipment,False,Warrant,Warning,False,0-15 Min,False
+2025-06-04,02:55,Canada,M,44,79,Hispanic,Equipment,DUI,False,,Warning,False,0-15 Min,False
+2024-12-01,23:32,Canada,M,79,61,White,Red light,Red light,True,,Warning,False,0-15 Min,False
+2025-03-30,23:40,USA,M,74,42,White,Seat belt,Equipment,True,,Citation,False,16-30 Min,False
+2024-12-25,03:25,USA,M,69,34,Black,DUI,Seat belt,False,Probable Cause,Citation,False,30+ Min,False
+2025-09-15,00:17,Australia,F,30,30,Hispanic,Red light,Equipment,True,Consent,Warning,False,0-15 Min,False
+2025-10-10,09:00,USA,M,58,37,White,Speeding,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-03-30,17:24,USA,M,20,42,White,Seat belt,Seat belt,False,Probable Cause,Citation,True,0-15 Min,False
+2025-08-12,08:50,USA,F,56,21,White,Red light,DUI,False,Consent,Citation,True,16-30 Min,False
+2024-11-07,21:35,USA,M,23,27,White,Speeding,DUI,False,,Citation,False,0-15 Min,False
+2024-11-08,07:27,Canada,F,25,20,Black,Red light,DUI,False,Consent,Citation,False,0-15 Min,False
+2025-03-08,20:01,USA,M,44,58,White,Red light,Speeding,True,Probable Cause,Warning,False,16-30 Min,True
+2025-03-14,17:53,USA,M,26,62,Asian,Red light,Speeding,False,Warrant,Citation,False,16-30 Min,False
+2025-06-07,07:56,Canada,M,79,35,White,Speeding,Speeding,False,Consent,Citation,False,0-15 Min,False
+2025-04-28,16:18,USA,M,54,64,White,Red light,Speeding,True,Probable Cause,Arrest,False,0-15 Min,True
+2025-02-23,05:23,USA,F,50,53,Black,Red light,Speeding,False,Warrant,Arrest,False,0-15 Min,False
+2025-03-17,16:27,USA,M,68,64,White,DUI,Equipment,False,Consent,Arrest,False,16-30 Min,False
+2025-04-13,04:44,USA,F,59,39,White,Red light,DUI,False,Probable Cause,Warning,False,0-15 Min,True
+2025-02-08,01:24,USA,F,61,51,White,Red light,Speeding,False,Consent,Citation,False,16-30 Min,False
+2024-12-24,04:55,USA,M,41,64,White,Equipment,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-04-11,22:30,USA,F,32,25,Asian,DUI,Seat belt,False,Probable Cause,Warning,False,0-15 Min,False
+2025-03-18,05:37,USA,F,76,57,White,Seat belt,Seat belt,False,Probable Cause,Warning,False,0-15 Min,False
+2025-01-04,06:41,USA,M,71,66,Hispanic,Equipment,Equipment,True,,Citation,True,0-15 Min,False
+2025-10-01,16:41,USA,M,49,61,Hispanic,Speeding,Equipment,False,,Warning,False,16-30 Min,False
+2025-07-06,12:41,Australia,M,49,36,White,Seat belt,Red light,False,Probable Cause,Citation,False,0-15 Min,False
+2025-03-25,01:57,USA,M,41,59,White,DUI,Equipment,True,,Citation,False,30+ Min,False
+2024-10-27,03:36,USA,M,58,58,White,Equipment,Equipment,False,Probable Cause,Warning,False,16-30 Min,False
+2025-09-18,12:54,USA,M,69,54,Hispanic,Seat belt,Red light,False,Consent,Arrest,False,30+ Min,False
+2025-05-11,11:25,Australia,M,66,23,White,DUI,DUI,False,Consent,Warning,False,0-15 Min,False
+2025-04-15,05:05,UK,F,79,69,Asian,Seat belt,Seat belt,False,Probable Cause,Citation,False,0-15 Min,True
+2025-05-03,20:06,Canada,F,66,43,Hispanic,Red light,Seat belt,False,Consent,Arrest,True,0-15 Min,False
+2025-05-18,22:32,Canada,M,75,51,White,Speeding,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2024-11-07,18:28,USA,F,69,76,Hispanic,Equipment,Red light,False,,Citation,False,16-30 Min,False
+2025-10-08,10:45,USA,F,29,73,Black,Equipment,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-10-06,16:56,USA,M,79,76,White,DUI,Speeding,False,Consent,Warning,False,0-15 Min,False
+2025-10-13,17:57,USA,F,56,62,Asian,Speeding,Speeding,False,,Warning,False,16-30 Min,False
+2025-06-21,02:36,USA,M,19,23,White,Seat belt,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2024-10-23,14:01,Canada,M,20,54,White,DUI,DUI,False,Probable Cause,Warning,False,0-15 Min,True
+2025-04-24,11:14,Canada,M,66,74,White,Red light,Red light,False,Consent,Warning,True,0-15 Min,False
+2025-06-18,13:36,UK,F,54,50,White,Red light,Red light,False,Consent,Citation,False,0-15 Min,False
+2025-04-28,12:20,Australia,M,66,70,White,Red light,Seat belt,False,Probable Cause,Warning,True,16-30 Min,False
+2024-11-27,04:10,Canada,F,73,39,White,DUI,Red light,False,Consent,Warning,False,0-15 Min,False
+2025-07-03,06:48,USA,F,34,38,Asian,DUI,Red light,True,,Warning,False,16-30 Min,False
+2025-07-03,07:15,USA,M,76,23,White,Seat belt,Red light,True,Probable Cause,Warning,False,0-15 Min,False
+2025-09-16,10:08,USA,M,66,23,White,Red light,Speeding,False,Consent,Citation,False,0-15 Min,False
+2024-11-21,22:53,USA,F,19,72,Black,Speeding,Red light,False,Probable Cause,Citation,False,0-15 Min,False
+2024-12-15,23:25,USA,M,19,65,White,Red light,Speeding,False,,Warning,False,0-15 Min,False
+2025-02-28,18:56,USA,M,45,21,Black,Seat belt,Equipment,False,,Warning,False,0-15 Min,True
+2025-01-11,11:21,UK,M,71,47,White,Equipment,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-09-10,16:15,USA,F,40,28,White,Speeding,Speeding,False,Consent,Warning,False,0-15 Min,False
+2025-08-25,18:07,USA,M,54,79,White,Seat belt,Red light,False,Probable Cause,Citation,False,16-30 Min,False
+2025-05-25,02:03,USA,F,49,79,White,Equipment,Seat belt,False,Consent,Warning,False,0-15 Min,False
+2025-09-03,20:01,USA,M,50,47,White,Red light,DUI,False,Probable Cause,Warning,False,0-15 Min,False
+2024-12-08,16:23,USA,M,18,48,Hispanic,Speeding,Seat belt,False,Consent,Warning,False,0-15 Min,False
+2024-10-17,13:09,Canada,M,36,41,White,Red light,Seat belt,False,Warrant,Citation,False,0-15 Min,False
+2025-09-26,02:59,Australia,F,79,72,Asian,Speeding,Speeding,True,Consent,Warning,True,16-30 Min,True
+2024-11-15,18:44,Australia,M,19,26,White,Red light,Seat belt,True,Probable Cause,Warning,False,0-15 Min,False
+2025-07-12,13:39,USA,M,70,72,Black,Seat belt,DUI,True,,Citation,False,0-15 Min,False
+2024-12-29,20:02,USA,M,61,20,White,Speeding,Seat belt,False,Probable Cause,Citation,True,0-15 Min,False
+2025-03-16,22:08,USA,M,43,68,White,Seat belt,Equipment,False,Consent,Warning,False,0-15 Min,False
+2024-12-04,16:37,Australia,M,49,48,Black,Equipment,Equipment,False,Consent,Warning,False,0-15 Min,False
+2024-11-28,07:28,USA,M,23,57,Black,DUI,Red light,False,,Warning,False,16-30 Min,False
+2024-11-26,09:11,USA,F,49,54,White,DUI,Speeding,True,Consent,Warning,False,0-15 Min,False
+2025-09-03,13:28,Canada,M,72,53,White,Equipment,Speeding,False,Probable Cause,Citation,False,16-30 Min,False
+2025-03-07,08:23,USA,M,21,41,Black,DUI,Seat belt,False,,Citation,True,0-15 Min,False
+2025-08-12,15:47,Canada,F,72,48,White,Equipment,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2025-02-26,10:36,Canada,M,28,23,White,Red light,Speeding,False,Consent,Citation,False,16-30 Min,False
+2025-04-28,17:20,USA,M,73,19,White,Red light,Seat belt,False,Consent,Warning,False,16-30 Min,False
+2025-04-16,02:16,Canada,M,76,37,White,DUI,Equipment,True,Probable Cause,Citation,False,0-15 Min,False
+2025-08-14,04:02,Canada,M,34,45,White,DUI,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-02-13,23:17,Canada,M,55,28,White,Seat belt,Equipment,False,Warrant,Citation,False,0-15 Min,False
+2025-01-10,02:39,USA,M,41,21,White,Red light,Red light,False,Consent,Warning,False,0-15 Min,False
+2024-10-17,19:08,Canada,F,22,32,White,DUI,Equipment,False,Warrant,Arrest,False,16-30 Min,False
+2025-03-07,13:29,UK,M,69,23,White,DUI,DUI,False,Probable Cause,Citation,False,16-30 Min,False
+2025-09-21,02:01,USA,M,51,71,White,DUI,DUI,False,Consent,Warning,False,16-30 Min,False
+2024-10-17,05:32,USA,M,23,66,White,Red light,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2025-09-24,09:26,USA,M,39,47,White,Seat belt,Speeding,False,,Warning,False,0-15 Min,False
+2025-09-10,18:32,Canada,M,28,73,White,Equipment,Speeding,False,Probable Cause,Citation,False,16-30 Min,False
+2024-12-26,02:34,Canada,F,65,55,White,DUI,Seat belt,False,,Warning,False,30+ Min,False
+2025-09-28,09:22,UK,M,33,68,White,Seat belt,Red light,True,Probable Cause,Citation,False,0-15 Min,False
+2025-07-19,20:43,USA,M,50,79,White,Speeding,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2025-07-06,12:35,USA,M,26,74,Black,DUI,Equipment,False,,Warning,False,0-15 Min,False
+2025-08-04,16:40,USA,M,77,19,Hispanic,Seat belt,Speeding,False,,Warning,False,0-15 Min,False
+2025-09-06,06:58,Canada,F,76,32,White,Seat belt,DUI,False,Consent,Citation,False,16-30 Min,False
+2025-05-22,01:02,USA,M,23,28,Hispanic,DUI,Red light,False,Consent,Warning,False,16-30 Min,False
+2024-11-16,11:15,USA,M,33,25,White,DUI,Speeding,False,,Citation,False,0-15 Min,False
+2025-07-20,09:55,USA,M,46,43,Asian,DUI,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2025-06-12,03:51,USA,F,20,68,Black,Equipment,Speeding,False,Probable Cause,Citation,False,0-15 Min,False
+2025-02-22,05:06,USA,F,37,62,White,Speeding,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2024-10-20,14:52,Canada,M,77,61,White,Red light,Red light,False,,Citation,False,0-15 Min,False
+2025-02-06,22:36,Canada,F,76,22,White,Red light,Red light,False,Probable Cause,Warning,True,0-15 Min,False
+2025-08-03,21:08,USA,M,53,23,White,Seat belt,Seat belt,False,,Warning,False,0-15 Min,False
+2025-05-20,01:40,UK,M,36,43,Hispanic,Seat belt,Seat belt,False,Warrant,Citation,False,0-15 Min,False
+2025-06-19,12:40,USA,M,43,71,White,Speeding,Seat belt,False,Warrant,Citation,False,16-30 Min,False
+2024-10-23,13:08,USA,M,20,21,Black,Red light,Seat belt,False,Probable Cause,Warning,False,16-30 Min,False
+2024-11-22,09:05,Canada,F,36,36,White,DUI,Seat belt,False,Probable Cause,Warning,False,0-15 Min,False
+2025-03-12,15:46,USA,M,37,37,White,Speeding,DUI,False,Probable Cause,Arrest,False,0-15 Min,False
+2025-06-24,10:54,USA,F,49,50,White,Speeding,DUI,False,Consent,Citation,True,0-15 Min,False
+2024-12-20,18:23,USA,M,24,37,White,Speeding,DUI,False,Warrant,Warning,False,0-15 Min,False
+2024-11-23,09:26,USA,M,69,66,Hispanic,Seat belt,Red light,True,Probable Cause,Warning,False,0-15 Min,False
+2025-06-11,11:00,USA,M,58,29,White,Seat belt,Speeding,False,Consent,Citation,False,0-15 Min,False
+2025-05-01,14:33,USA,M,50,64,Hispanic,Equipment,Red light,True,Consent,Citation,True,16-30 Min,False
+2024-11-16,23:13,USA,M,57,18,White,Equipment,Speeding,False,Consent,Warning,False,0-15 Min,False
+2025-09-05,17:05,USA,M,56,43,White,DUI,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-01-22,13:49,UK,F,35,31,Hispanic,DUI,DUI,False,Probable Cause,Warning,False,0-15 Min,False
+2024-12-22,03:31,USA,M,57,55,White,Red light,Red light,False,,Citation,False,16-30 Min,False
+2025-03-13,01:12,UK,M,18,54,White,Speeding,DUI,True,,Warning,False,0-15 Min,False
+2024-12-14,07:51,USA,M,28,79,Asian,Red light,Seat belt,False,Probable Cause,Warning,False,16-30 Min,False
+2025-06-10,11:00,USA,M,45,28,White,Red light,Speeding,False,Consent,Arrest,False,0-15 Min,False
+2024-12-08,23:11,USA,M,74,53,White,Red light,Speeding,False,Probable Cause,Citation,False,0-15 Min,False
+2024-10-27,11:12,USA,F,42,30,White,Equipment,Equipment,False,,Warning,True,16-30 Min,False
+2025-08-25,21:13,USA,M,67,60,Hispanic,DUI,DUI,True,Probable Cause,Warning,False,0-15 Min,False
+2025-03-27,10:06,USA,M,40,20,White,Seat belt,Red light,False,Warrant,Citation,True,0-15 Min,False
+2025-07-16,17:27,Canada,F,48,50,White,Seat belt,DUI,False,Consent,Arrest,False,0-15 Min,False
+2024-12-26,06:01,USA,M,47,23,White,DUI,Red light,False,Probable Cause,Citation,True,16-30 Min,False
+2025-03-08,11:00,USA,F,59,67,Black,Seat belt,Red light,False,,Warning,False,0-15 Min,False
+2025-10-05,00:56,UK,F,52,73,White,Speeding,DUI,False,,Warning,False,0-15 Min,False
+2025-10-16,23:43,Australia,F,24,27,White,Seat belt,Equipment,False,Consent,Citation,False,0-15 Min,False
+2025-06-22,22:36,USA,M,77,22,White,Red light,Red light,False,Consent,Citation,False,0-15 Min,False
+2024-11-14,11:39,USA,M,33,40,Asian,Speeding,Equipment,False,Consent,Citation,False,0-15 Min,False
+2025-07-25,02:42,USA,M,43,27,White,Speeding,Speeding,False,Consent,Warning,True,16-30 Min,False
+2024-11-26,18:51,USA,M,65,61,White,Speeding,Speeding,False,Consent,Warning,False,0-15 Min,False
+2025-10-03,02:42,USA,M,74,19,White,Seat belt,Seat belt,True,Probable Cause,Citation,False,0-15 Min,False
+2025-04-25,10:17,USA,M,69,30,White,Seat belt,Equipment,False,Consent,Citation,False,0-15 Min,False
+2024-12-08,16:36,USA,M,77,57,Hispanic,Speeding,Seat belt,False,Consent,Warning,False,16-30 Min,False
+2025-04-26,22:00,Canada,M,66,19,White,DUI,DUI,False,,Citation,False,0-15 Min,False
+2025-03-14,21:36,UK,M,19,37,Asian,Speeding,Red light,False,Probable Cause,Citation,True,0-15 Min,False
+2024-11-28,18:46,USA,M,18,18,Black,DUI,DUI,False,Consent,Warning,False,0-15 Min,False
+2025-04-15,07:36,USA,M,65,54,Black,DUI,Red light,False,,Citation,False,16-30 Min,False
+2025-04-24,17:50,USA,M,79,26,White,Speeding,Equipment,False,Consent,Warning,False,0-15 Min,False
+2024-11-19,00:41,Canada,M,29,34,Black,Seat belt,Speeding,False,Consent,Citation,False,30+ Min,False
+2024-10-25,21:57,USA,M,22,26,Hispanic,Equipment,Speeding,False,,Citation,False,0-15 Min,False
+2024-11-21,22:59,USA,M,54,28,Hispanic,Equipment,Seat belt,False,Warrant,Warning,False,16-30 Min,False
+2025-06-21,16:15,Canada,M,49,32,White,Speeding,Red light,False,Consent,Citation,False,0-15 Min,True
+2025-04-29,16:17,Canada,F,76,41,White,Speeding,DUI,False,Warrant,Warning,False,16-30 Min,False
+2025-07-11,06:22,Canada,M,72,55,Black,Seat belt,DUI,False,,Warning,False,16-30 Min,False
+2025-07-17,05:47,USA,F,26,72,Hispanic,Red light,Speeding,False,,Warning,False,0-15 Min,False
+2025-06-21,21:53,USA,F,58,52,White,Red light,Red light,False,Consent,Citation,False,0-15 Min,False
+2025-02-14,19:46,USA,M,52,47,White,Speeding,DUI,True,Probable Cause,Warning,False,0-15 Min,False
+2025-09-01,20:19,USA,M,36,48,White,Seat belt,Seat belt,False,Consent,Warning,False,0-15 Min,False
+2024-11-28,18:38,USA,M,65,66,White,DUI,Speeding,True,,Citation,False,16-30 Min,False
+2025-07-17,21:53,Canada,M,33,22,Hispanic,Speeding,Red light,False,Probable Cause,Warning,False,30+ Min,False
+2025-09-22,04:20,USA,M,20,79,Hispanic,Equipment,Seat belt,True,Probable Cause,Warning,False,0-15 Min,True
+2025-06-30,05:09,Australia,F,37,77,White,DUI,DUI,False,Consent,Arrest,True,0-15 Min,False
+2025-01-28,14:08,Canada,M,41,61,White,Speeding,Equipment,False,,Warning,False,0-15 Min,False
+2025-07-17,04:37,Australia,M,71,67,White,Seat belt,Speeding,True,,Citation,False,0-15 Min,True
+2024-12-05,07:41,USA,M,73,31,Asian,Red light,Red light,True,,Warning,False,16-30 Min,True
+2025-10-06,11:32,USA,M,50,70,Black,DUI,Equipment,True,Consent,Citation,False,0-15 Min,False
+2025-05-15,23:53,USA,M,41,73,White,Speeding,Red light,False,Warrant,Warning,False,30+ Min,False
+2025-03-28,14:14,USA,M,69,28,Asian,Speeding,Seat belt,False,,Citation,False,0-15 Min,False
+2025-08-21,11:18,USA,M,28,26,Black,DUI,Equipment,False,,Arrest,False,0-15 Min,False
+2024-11-28,20:38,UK,M,66,51,White,DUI,Equipment,False,Probable Cause,Citation,False,0-15 Min,False
+2025-05-14,06:56,USA,M,25,29,Black,Seat belt,DUI,False,Probable Cause,Warning,False,16-30 Min,True
+2025-06-29,07:42,Canada,M,53,52,Black,Equipment,DUI,True,,Warning,False,16-30 Min,False
+2025-05-25,20:27,Australia,M,55,52,White,DUI,Seat belt,False,,Citation,False,0-15 Min,False
+2025-01-11,06:05,USA,M,57,18,Hispanic,Speeding,Speeding,False,Consent,Citation,False,0-15 Min,False
+2024-11-05,23:50,USA,M,37,57,White,Seat belt,Seat belt,False,Consent,Warning,False,0-15 Min,False
+2025-01-09,21:45,Canada,F,79,39,White,Seat belt,Speeding,False,,Arrest,False,0-15 Min,False
+2024-12-07,13:00,USA,M,52,77,Black,Red light,Speeding,False,Probable Cause,Citation,False,16-30 Min,False
+2025-09-22,06:43,UK,M,65,46,White,Equipment,Equipment,False,Consent,Warning,True,0-15 Min,False
+2025-02-14,11:41,UK,M,79,25,Black,DUI,Speeding,False,,Citation,False,16-30 Min,False
+2025-07-10,07:29,UK,M,42,28,White,Red light,Red light,True,Probable Cause,Arrest,False,16-30 Min,False
+2024-11-07,21:44,USA,M,52,58,White,Equipment,DUI,True,Consent,Citation,True,0-15 Min,False
+2025-02-22,18:58,USA,F,42,54,Hispanic,Speeding,Equipment,True,Probable Cause,Citation,False,0-15 Min,False
+2025-04-03,08:35,Australia,M,46,31,White,Seat belt,Red light,False,Consent,Arrest,False,0-15 Min,False
+2025-07-20,13:35,USA,M,35,77,White,DUI,DUI,False,,Citation,False,16-30 Min,False
+2025-03-24,18:45,UK,F,63,47,Hispanic,Equipment,Seat belt,True,,Warning,False,16-30 Min,False
+2025-03-29,18:14,USA,M,35,52,White,Speeding,Equipment,True,Consent,Citation,False,0-15 Min,False
+2024-12-09,08:55,UK,M,19,38,White,Red light,Equipment,False,Consent,Warning,False,0-15 Min,False
+2024-11-24,20:14,USA,M,71,54,White,Equipment,Equipment,True,Consent,Warning,False,0-15 Min,False
+2025-02-18,01:36,USA,F,52,22,White,Speeding,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-02-08,08:57,USA,M,33,36,Hispanic,Red light,DUI,False,Consent,Citation,False,0-15 Min,False
+2024-11-29,07:19,USA,M,78,76,Hispanic,Speeding,Equipment,False,Consent,Warning,False,30+ Min,False
+2025-03-18,15:13,Canada,M,58,31,White,Speeding,Seat belt,False,Warrant,Citation,False,0-15 Min,False
+2025-10-02,05:43,UK,M,53,43,White,Red light,Seat belt,False,Warrant,Warning,False,0-15 Min,False
+2025-01-23,23:05,USA,F,50,79,Black,DUI,Speeding,False,Consent,Citation,False,0-15 Min,False
+2025-07-06,07:54,USA,M,21,21,Hispanic,Seat belt,Seat belt,True,Probable Cause,Citation,False,0-15 Min,False
+2024-11-22,15:31,UK,F,50,42,White,Seat belt,Red light,False,Warrant,Warning,False,30+ Min,False
+2024-10-21,21:02,USA,M,31,62,White,Seat belt,Seat belt,False,Warrant,Citation,False,0-15 Min,False
+2025-08-14,17:55,Canada,F,38,59,White,Red light,DUI,False,,Warning,False,0-15 Min,False
+2025-05-17,20:14,USA,F,65,42,Hispanic,Speeding,DUI,False,Warrant,Warning,False,16-30 Min,False
+2024-11-28,20:45,USA,M,37,35,Black,DUI,DUI,True,Probable Cause,Citation,False,0-15 Min,False
+2024-11-14,11:23,USA,M,73,57,White,Red light,Speeding,False,,Warning,False,0-15 Min,False
+2024-12-05,10:57,UK,F,25,25,White,Red light,Red light,False,,Arrest,False,0-15 Min,False
+2025-04-27,10:57,USA,M,24,56,White,Equipment,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2025-05-10,02:34,USA,M,20,57,White,Equipment,Equipment,False,,Citation,False,0-15 Min,False
+2025-04-15,21:43,Canada,M,34,31,Hispanic,Equipment,Red light,False,Probable Cause,Warning,False,16-30 Min,False
+2025-02-02,13:22,USA,M,50,49,White,Seat belt,Seat belt,False,Probable Cause,Arrest,False,0-15 Min,False
+2025-02-27,16:56,USA,M,65,68,Black,Seat belt,Equipment,False,Probable Cause,Citation,False,0-15 Min,False
+2025-06-27,17:34,USA,F,29,78,Hispanic,Speeding,DUI,False,Consent,Arrest,False,0-15 Min,False
+2025-04-06,19:59,USA,M,76,55,Black,Red light,Speeding,True,,Warning,False,0-15 Min,False
+2025-10-12,20:25,Canada,F,68,50,White,DUI,Equipment,False,Consent,Citation,False,0-15 Min,False
+2025-05-01,11:07,UK,M,39,40,White,DUI,Seat belt,False,,Warning,False,0-15 Min,True
+2025-05-24,09:46,UK,F,72,32,White,Equipment,DUI,False,Consent,Warning,False,0-15 Min,False
+2024-11-27,02:14,USA,M,39,50,White,Speeding,Seat belt,False,Probable Cause,Citation,False,16-30 Min,False
+2025-08-14,19:40,UK,M,63,42,White,DUI,Equipment,False,,Arrest,False,16-30 Min,False
+2024-11-16,07:16,Canada,F,47,34,Asian,Seat belt,DUI,True,Probable Cause,Arrest,False,0-15 Min,False
+2024-12-26,16:30,UK,M,55,50,Black,Red light,Red light,False,,Citation,False,0-15 Min,False
+2024-12-15,02:19,Canada,F,55,64,White,Speeding,Equipment,True,Probable Cause,Warning,False,0-15 Min,True
+2025-02-21,06:47,Canada,M,62,72,Hispanic,Equipment,Seat belt,False,Warrant,Arrest,False,16-30 Min,False
+2025-07-13,04:55,UK,F,68,19,White,Red light,Speeding,False,,Citation,False,0-15 Min,False
+2025-05-20,15:27,USA,M,71,31,Black,Equipment,DUI,False,,Citation,False,0-15 Min,False
+2025-07-19,12:08,Canada,F,25,70,White,Red light,Equipment,False,Consent,Warning,True,0-15 Min,False
+2025-02-21,19:12,Australia,M,44,57,Hispanic,Speeding,Equipment,False,Warrant,Citation,False,0-15 Min,False
+2025-01-09,16:36,Canada,M,44,57,Hispanic,DUI,Red light,False,Probable Cause,Arrest,False,0-15 Min,False
+2025-10-04,02:08,Canada,M,51,68,Black,DUI,DUI,False,,Warning,True,0-15 Min,False
+2025-01-12,14:15,UK,F,38,56,White,DUI,Red light,False,Probable Cause,Warning,False,16-30 Min,False
+2025-03-25,20:46,USA,F,47,68,Hispanic,Red light,DUI,False,,Warning,False,0-15 Min,False
+2025-01-29,21:20,UK,M,50,23,White,Seat belt,Red light,False,Probable Cause,Citation,True,16-30 Min,False
+2025-05-31,11:02,USA,M,45,23,Asian,Red light,DUI,False,Probable Cause,Citation,False,30+ Min,False
+2025-05-04,23:13,UK,M,64,20,White,Red light,Speeding,False,Consent,Warning,False,0-15 Min,False
+2025-10-01,17:52,Australia,M,50,24,Black,Equipment,Red light,False,Probable Cause,Warning,False,16-30 Min,False
+2025-07-29,10:34,UK,M,22,68,White,Speeding,Equipment,False,Consent,Warning,True,30+ Min,False
+2024-12-21,01:44,USA,F,77,25,Black,DUI,Equipment,False,,Warning,False,0-15 Min,False
+2025-05-02,07:27,USA,M,78,59,White,Speeding,DUI,False,,Citation,False,0-15 Min,False
+2025-01-15,09:39,USA,M,65,69,White,Speeding,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-06-10,15:11,Australia,M,36,32,Black,Speeding,Red light,False,Consent,Citation,False,0-15 Min,False
+2025-10-06,21:55,USA,F,21,64,White,Red light,Equipment,False,,Arrest,False,0-15 Min,False
+2025-07-13,15:52,USA,M,52,46,White,Equipment,DUI,False,Consent,Warning,False,0-15 Min,False
+2025-05-29,10:30,UK,F,66,50,White,Seat belt,DUI,True,Probable Cause,Arrest,False,16-30 Min,False
+2024-11-07,07:36,USA,M,34,69,Hispanic,Speeding,Red light,False,,Warning,False,0-15 Min,False
+2025-07-13,19:35,USA,M,61,47,White,DUI,Seat belt,True,Consent,Citation,False,0-15 Min,False
+2025-03-28,10:20,USA,M,45,56,Asian,Red light,DUI,False,Consent,Warning,False,16-30 Min,False
+2025-02-22,14:55,USA,F,47,44,White,DUI,Speeding,False,,Arrest,False,0-15 Min,False
+2025-08-16,15:53,Canada,M,46,53,Black,Seat belt,Speeding,False,Consent,Citation,False,0-15 Min,False
+2025-09-21,07:55,Canada,M,63,46,White,Speeding,Seat belt,False,Probable Cause,Arrest,False,0-15 Min,False
+2025-01-17,06:25,USA,M,70,55,Black,Seat belt,Seat belt,False,Probable Cause,Warning,False,16-30 Min,False
+2025-06-09,00:42,Canada,M,23,74,White,Seat belt,DUI,False,,Warning,False,0-15 Min,False
+2025-05-29,22:27,USA,F,52,50,Hispanic,Red light,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2025-05-03,07:54,Canada,F,77,78,Black,Speeding,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-02-02,18:22,USA,M,58,54,White,DUI,Speeding,True,Consent,Warning,False,0-15 Min,False
+2025-05-10,18:05,USA,M,54,44,Black,Seat belt,DUI,True,Probable Cause,Warning,False,16-30 Min,False
+2024-11-01,22:20,Canada,M,41,72,White,Red light,Seat belt,False,Consent,Warning,True,0-15 Min,False
+2024-12-06,06:49,Canada,M,46,50,Black,Red light,Equipment,False,Probable Cause,Citation,True,16-30 Min,False
+2025-09-22,21:17,UK,M,66,79,Black,Equipment,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-03-31,23:31,Canada,M,63,21,Hispanic,Seat belt,Speeding,False,Consent,Arrest,False,16-30 Min,False
+2025-07-24,14:56,Canada,M,70,39,Hispanic,DUI,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2025-01-18,04:58,USA,M,48,19,Black,Equipment,DUI,False,,Warning,False,0-15 Min,False
+2025-03-18,23:41,USA,F,52,27,White,Speeding,Speeding,False,Consent,Citation,False,0-15 Min,False
+2024-11-21,08:08,USA,M,77,22,Black,Equipment,Equipment,False,Consent,Warning,True,0-15 Min,False
+2025-02-13,11:02,USA,M,50,76,White,Equipment,DUI,False,,Citation,False,16-30 Min,False
+2025-02-17,05:06,USA,M,69,27,White,Red light,Speeding,False,Warrant,Citation,False,0-15 Min,False
+2025-05-21,16:31,USA,M,78,50,Black,DUI,DUI,False,Warrant,Citation,False,16-30 Min,False
+2025-07-30,17:50,UK,M,38,71,White,Seat belt,Speeding,True,,Warning,False,16-30 Min,False
+2025-06-01,05:29,USA,M,49,55,White,Red light,Equipment,False,Consent,Citation,False,0-15 Min,False
+2024-12-01,03:12,Canada,M,40,30,White,Equipment,Seat belt,False,Warrant,Warning,True,0-15 Min,False
+2024-11-15,00:45,USA,F,50,48,Black,DUI,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-01-29,21:23,Canada,M,20,64,White,Red light,Red light,True,Consent,Arrest,False,0-15 Min,False
+2024-11-03,05:31,UK,M,35,53,White,Seat belt,Red light,False,Consent,Warning,False,0-15 Min,False
+2024-11-13,19:30,USA,M,42,62,White,Red light,Speeding,True,,Citation,False,16-30 Min,False
+2025-09-07,23:35,USA,M,59,41,White,Red light,Red light,True,Consent,Warning,False,0-15 Min,False
+2025-06-05,05:14,Canada,M,48,69,White,Seat belt,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-05-14,10:07,USA,F,71,73,Hispanic,Speeding,Red light,False,Consent,Citation,False,0-15 Min,False
+2025-01-15,15:01,USA,M,75,32,Black,Red light,Equipment,False,Warrant,Warning,False,0-15 Min,False
+2025-03-12,00:47,USA,F,20,46,White,Red light,Equipment,False,,Citation,False,0-15 Min,False
+2025-10-16,06:59,USA,M,57,25,White,Speeding,DUI,False,Probable Cause,Warning,False,0-15 Min,False
+2024-12-21,21:00,UK,F,63,22,White,DUI,Red light,False,Probable Cause,Citation,False,16-30 Min,True
+2024-10-29,17:16,UK,M,41,46,Asian,Red light,Seat belt,True,Consent,Citation,False,0-15 Min,False
+2024-10-16,14:43,Australia,M,67,64,Asian,Equipment,Speeding,False,Consent,Citation,True,0-15 Min,False
+2024-12-01,05:27,USA,M,49,21,White,Red light,DUI,False,Probable Cause,Warning,True,0-15 Min,False
+2025-01-26,13:19,Canada,M,64,29,Hispanic,Equipment,Seat belt,False,Consent,Citation,True,0-15 Min,False
+2025-08-07,00:56,USA,F,39,62,White,DUI,DUI,False,Consent,Arrest,False,16-30 Min,True
+2024-12-02,01:52,USA,M,40,19,White,Speeding,Seat belt,False,,Warning,False,0-15 Min,False
+2025-01-15,01:46,Canada,M,19,44,White,Seat belt,Seat belt,True,Probable Cause,Citation,True,0-15 Min,False
+2024-12-24,20:00,USA,F,44,48,White,Red light,Speeding,False,,Warning,True,0-15 Min,False
+2025-06-21,22:14,UK,M,59,68,White,Speeding,Equipment,False,,Citation,False,0-15 Min,False
+2025-09-11,05:58,USA,M,19,68,White,Speeding,DUI,True,Consent,Citation,False,0-15 Min,False
+2024-10-29,02:09,USA,F,43,53,White,Speeding,Seat belt,False,Consent,Citation,False,16-30 Min,False
+2025-04-30,20:50,USA,F,34,53,Hispanic,Red light,Red light,False,Probable Cause,Arrest,False,16-30 Min,False
+2025-02-06,02:12,UK,M,57,43,Black,Speeding,Red light,True,Probable Cause,Warning,False,0-15 Min,False
+2025-07-13,21:57,Canada,F,50,60,Hispanic,DUI,Red light,False,Probable Cause,Citation,False,0-15 Min,False
+2025-05-02,15:40,Australia,F,26,44,Black,Red light,DUI,False,Probable Cause,Warning,False,16-30 Min,False
+2024-12-09,16:49,USA,M,60,22,Hispanic,Equipment,Speeding,True,,Citation,False,0-15 Min,False
+2025-05-08,05:44,USA,M,71,37,White,Equipment,Equipment,False,Probable Cause,Citation,False,0-15 Min,False
+2025-08-30,16:11,USA,F,65,28,White,Seat belt,DUI,False,Consent,Arrest,False,16-30 Min,False
+2024-12-04,23:50,Canada,M,56,79,White,Seat belt,Seat belt,False,,Warning,True,16-30 Min,False
+2024-10-19,09:26,UK,F,46,27,White,Speeding,Seat belt,True,Warrant,Citation,False,0-15 Min,False
+2025-10-14,01:19,Canada,M,59,57,White,Red light,Red light,True,Consent,Warning,False,0-15 Min,False
+2025-03-15,10:56,USA,M,72,55,White,Red light,Speeding,False,,Citation,False,16-30 Min,False
+2024-11-12,11:53,USA,M,43,23,Black,Speeding,Seat belt,False,Probable Cause,Warning,False,0-15 Min,False
+2024-12-15,03:44,USA,M,52,25,Hispanic,Seat belt,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-03-29,18:36,Canada,M,67,40,White,Red light,Speeding,False,Probable Cause,Warning,True,0-15 Min,False
+2025-04-27,08:39,USA,M,42,64,White,Equipment,Red light,False,,Warning,False,0-15 Min,True
+2025-03-25,00:26,USA,M,41,43,Asian,Equipment,Equipment,True,Probable Cause,Warning,False,0-15 Min,False
+2024-12-03,06:49,USA,F,30,63,White,Equipment,Seat belt,False,Consent,Warning,False,0-15 Min,False
+2025-09-16,15:37,Canada,F,77,60,White,Red light,DUI,False,Probable Cause,Warning,False,0-15 Min,False
+2025-04-02,01:22,USA,F,75,29,White,Equipment,Equipment,False,,Citation,False,0-15 Min,False
+2025-01-01,19:13,USA,M,24,43,Asian,Equipment,Equipment,False,,Arrest,False,16-30 Min,False
+2025-07-07,04:04,USA,M,74,30,Black,Red light,DUI,False,Probable Cause,Arrest,False,16-30 Min,False
+2025-04-22,03:23,Canada,M,53,57,Black,Red light,Equipment,False,Consent,Citation,False,0-15 Min,False
+2025-04-07,17:32,USA,F,62,79,White,Speeding,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-07-25,07:51,UK,M,37,35,Asian,Equipment,Red light,False,Consent,Citation,False,0-15 Min,False
+2025-09-12,03:05,USA,M,18,42,Asian,Seat belt,Red light,False,,Citation,False,16-30 Min,False
+2025-07-17,17:43,Canada,M,25,50,Black,Speeding,Equipment,False,Consent,Warning,False,16-30 Min,False
+2025-06-28,05:19,Canada,F,63,64,White,Seat belt,DUI,False,Probable Cause,Warning,False,0-15 Min,False
+2025-08-15,16:47,USA,M,33,57,White,Seat belt,Seat belt,True,Probable Cause,Warning,False,0-15 Min,False
+2025-04-13,00:10,USA,M,31,77,Black,Speeding,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-10-14,07:37,Canada,M,29,60,White,Equipment,Equipment,True,Warrant,Warning,False,16-30 Min,True
+2025-04-16,13:01,UK,F,68,29,Black,Equipment,Seat belt,False,Consent,Warning,True,30+ Min,False
+2025-04-11,12:31,USA,M,40,61,White,Seat belt,DUI,False,Probable Cause,Warning,False,0-15 Min,False
+2025-07-27,08:48,UK,M,32,53,Black,DUI,DUI,False,,Citation,False,16-30 Min,False
+2024-11-15,09:00,Canada,M,45,65,White,Equipment,Equipment,False,,Citation,False,0-15 Min,False
+2025-02-24,07:58,USA,M,51,21,Hispanic,Seat belt,DUI,True,Probable Cause,Citation,False,16-30 Min,True
+2024-11-17,13:16,USA,M,19,22,Black,DUI,Red light,False,Probable Cause,Citation,True,0-15 Min,False
+2025-01-10,17:44,USA,M,49,73,White,Equipment,DUI,False,Consent,Citation,False,0-15 Min,False
+2025-10-10,17:21,USA,F,40,54,White,Seat belt,Equipment,False,,Warning,False,0-15 Min,False
+2025-04-13,12:00,Canada,F,39,25,Hispanic,Red light,Speeding,False,Probable Cause,Arrest,False,16-30 Min,False
+2025-03-27,09:25,Canada,M,68,59,White,DUI,Speeding,False,Probable Cause,Arrest,False,16-30 Min,False
+2024-11-03,23:30,USA,M,42,66,Black,DUI,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2024-11-24,00:46,Canada,F,75,45,Black,Red light,Red light,True,Probable Cause,Warning,False,0-15 Min,False
+2025-01-17,23:57,USA,M,79,48,Hispanic,Seat belt,Seat belt,True,Probable Cause,Citation,False,0-15 Min,False
+2025-03-23,10:40,UK,M,78,75,Hispanic,Speeding,Speeding,False,,Citation,False,0-15 Min,False
+2025-02-12,23:46,USA,M,39,26,Hispanic,Speeding,Red light,False,,Arrest,False,16-30 Min,False
+2024-10-16,16:18,USA,M,75,71,White,DUI,Red light,False,Warrant,Warning,False,0-15 Min,False
+2024-12-25,06:59,USA,M,75,68,Hispanic,Seat belt,DUI,False,,Citation,False,0-15 Min,False
+2025-08-15,11:01,USA,M,39,46,Hispanic,Equipment,Seat belt,False,,Warning,False,16-30 Min,False
+2024-12-03,06:51,USA,M,66,31,White,Equipment,Speeding,False,Probable Cause,Warning,False,16-30 Min,False
+2025-02-22,12:41,Canada,F,69,57,White,Speeding,Equipment,True,,Arrest,False,0-15 Min,False
+2024-12-18,15:30,USA,M,59,58,White,Speeding,Equipment,False,Probable Cause,Citation,False,30+ Min,False
+2024-11-04,02:55,USA,M,23,39,White,Speeding,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-07-21,04:57,USA,M,32,28,Black,Speeding,Red light,False,Consent,Citation,False,0-15 Min,False
+2025-06-19,13:45,USA,M,71,40,White,Seat belt,DUI,False,,Citation,False,0-15 Min,False
+2025-03-13,18:38,Canada,M,60,18,White,DUI,Speeding,False,Consent,Citation,False,0-15 Min,False
+2025-07-31,14:22,UK,F,77,63,Hispanic,DUI,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-07-14,20:27,UK,M,54,54,Black,Speeding,DUI,False,,Warning,False,16-30 Min,False
+2025-04-22,04:12,USA,M,50,38,White,Seat belt,Red light,False,Consent,Warning,False,0-15 Min,False
+2024-12-16,23:09,UK,M,25,43,White,Red light,Seat belt,False,,Citation,False,0-15 Min,False
+2025-03-25,20:05,USA,M,70,63,Black,Speeding,Seat belt,False,,Citation,False,0-15 Min,False
+2025-01-16,21:40,UK,M,77,53,Hispanic,Red light,Seat belt,False,Probable Cause,Citation,False,30+ Min,False
+2024-10-28,06:33,USA,M,61,71,White,Seat belt,Speeding,False,Probable Cause,Citation,False,16-30 Min,False
+2025-05-16,20:36,USA,M,61,40,White,Seat belt,DUI,False,,Arrest,False,16-30 Min,False
+2025-02-18,10:17,USA,F,22,74,White,Speeding,Red light,False,Consent,Citation,False,0-15 Min,False
+2024-11-28,20:29,Canada,M,56,18,Hispanic,Speeding,Seat belt,False,Consent,Arrest,False,0-15 Min,False
+2025-08-09,00:55,USA,M,21,71,Black,Red light,Seat belt,False,Probable Cause,Warning,False,16-30 Min,False
+2024-11-16,22:09,UK,F,23,72,White,Speeding,Speeding,True,Consent,Warning,False,0-15 Min,False
+2025-02-22,13:04,USA,M,62,68,Black,DUI,Equipment,False,,Warning,False,0-15 Min,False
+2025-04-11,19:10,USA,F,49,57,Asian,DUI,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-07-07,04:08,Canada,M,69,32,Black,DUI,Equipment,False,,Citation,False,0-15 Min,False
+2025-08-07,03:33,UK,M,47,38,White,Equipment,Speeding,False,,Warning,False,16-30 Min,False
+2025-03-26,18:10,USA,M,64,64,White,Equipment,Seat belt,False,Warrant,Arrest,False,0-15 Min,False
+2025-08-23,16:58,UK,M,52,26,White,Speeding,DUI,False,,Warning,True,0-15 Min,False
+2025-06-09,21:15,USA,M,72,70,White,Red light,Seat belt,True,Warrant,Warning,False,0-15 Min,False
+2025-08-30,22:44,USA,F,57,26,Black,DUI,Seat belt,True,Warrant,Citation,False,0-15 Min,False
+2024-11-26,13:22,Canada,F,69,27,Hispanic,Seat belt,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2024-12-05,22:06,Canada,M,33,69,White,Equipment,Equipment,False,Consent,Citation,False,0-15 Min,False
+2025-02-24,10:16,USA,M,30,74,White,Speeding,DUI,False,Consent,Arrest,False,0-15 Min,False
+2025-04-11,23:55,USA,F,67,70,White,DUI,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-10-16,21:41,USA,F,77,43,White,Seat belt,Seat belt,False,Consent,Warning,False,0-15 Min,True
+2024-11-11,17:23,Canada,M,59,58,Black,Equipment,Speeding,False,Warrant,Warning,False,0-15 Min,False
+2025-09-28,15:39,UK,F,47,52,White,Seat belt,Equipment,True,Consent,Arrest,False,0-15 Min,False
+2025-08-07,06:25,USA,M,36,69,Asian,DUI,Seat belt,False,,Citation,False,16-30 Min,False
+2025-04-02,03:17,USA,M,34,42,White,Seat belt,Red light,False,Consent,Citation,False,0-15 Min,False
+2025-05-21,07:04,USA,M,73,43,White,Red light,Speeding,False,,Warning,False,30+ Min,False
+2025-08-01,18:12,USA,M,36,28,White,Speeding,Seat belt,True,Probable Cause,Arrest,False,0-15 Min,False
+2025-02-23,13:27,Canada,M,45,55,White,Equipment,Speeding,False,Consent,Citation,True,0-15 Min,False
+2024-11-20,23:16,USA,M,75,19,White,Speeding,Speeding,False,,Citation,False,0-15 Min,False
+2025-07-10,12:12,USA,M,72,24,Black,Seat belt,Seat belt,False,Warrant,Warning,False,0-15 Min,False
+2024-11-18,16:53,USA,M,43,35,Black,Seat belt,Seat belt,True,Probable Cause,Warning,False,0-15 Min,False
+2025-07-09,19:58,USA,M,54,44,White,Red light,Red light,False,Consent,Warning,False,0-15 Min,False
+2024-11-07,10:40,USA,F,43,51,White,Speeding,Equipment,False,,Citation,False,0-15 Min,False
+2025-05-11,04:34,Australia,M,70,44,White,Speeding,Red light,False,Warrant,Warning,False,0-15 Min,False
+2024-11-25,09:16,Canada,M,79,34,White,DUI,Red light,False,Consent,Warning,False,0-15 Min,False
+2025-04-01,07:10,USA,M,40,60,Hispanic,Speeding,Speeding,True,Consent,Arrest,False,0-15 Min,False
+2025-03-03,18:48,USA,F,26,76,White,Seat belt,Equipment,False,Consent,Warning,False,16-30 Min,False
+2025-02-03,01:00,USA,M,29,61,White,Seat belt,DUI,True,Consent,Warning,False,0-15 Min,False
+2025-09-26,22:13,USA,M,70,76,White,Red light,Equipment,False,Probable Cause,Citation,False,0-15 Min,False
+2024-12-14,13:05,Australia,F,18,68,White,DUI,Red light,False,Consent,Arrest,False,30+ Min,False
+2025-09-21,06:26,USA,F,75,71,White,Seat belt,Seat belt,False,Consent,Citation,False,16-30 Min,False
+2024-12-10,03:02,USA,M,75,41,Black,Seat belt,Equipment,False,Probable Cause,Warning,False,16-30 Min,False
+2024-11-05,05:35,Canada,F,18,42,White,Red light,Red light,True,,Citation,False,16-30 Min,True
+2025-09-07,17:40,Canada,F,64,24,White,Speeding,Equipment,False,Probable Cause,Citation,False,0-15 Min,False
+2025-03-25,09:55,USA,F,51,69,White,Equipment,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-05-23,02:32,USA,M,49,23,White,Seat belt,DUI,False,,Warning,False,0-15 Min,False
+2025-09-04,03:12,Canada,M,79,70,Black,Equipment,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-02-18,06:51,USA,F,71,41,White,DUI,DUI,False,Consent,Warning,False,0-15 Min,False
+2024-12-18,15:57,USA,M,65,50,White,DUI,Red light,True,,Arrest,False,16-30 Min,False
+2025-06-11,02:49,USA,F,42,66,White,Seat belt,Speeding,True,Warrant,Citation,False,0-15 Min,False
+2025-04-04,11:45,Canada,M,57,46,Asian,Red light,DUI,True,Consent,Arrest,False,16-30 Min,False
+2025-08-31,03:57,USA,M,62,60,White,Red light,Speeding,False,Consent,Warning,False,0-15 Min,False
+2025-03-30,17:50,USA,M,70,39,White,Seat belt,Red light,False,,Warning,True,0-15 Min,False
+2025-09-14,19:54,USA,M,18,43,Black,Speeding,Red light,False,,Warning,False,0-15 Min,False
+2025-04-17,01:32,USA,F,33,45,White,Seat belt,Equipment,False,Warrant,Warning,False,0-15 Min,False
+2025-09-04,11:58,USA,M,78,67,Hispanic,Equipment,Seat belt,False,Probable Cause,Citation,False,0-15 Min,True
+2024-10-23,12:17,UK,M,56,38,White,Equipment,Seat belt,False,Warrant,Citation,False,0-15 Min,False
+2025-08-14,18:18,Australia,M,22,66,White,Seat belt,DUI,False,Probable Cause,Warning,False,0-15 Min,False
+2025-02-04,01:11,USA,M,39,24,Asian,Speeding,Speeding,False,,Arrest,False,0-15 Min,False
+2024-12-23,19:16,Canada,M,46,34,Black,Equipment,Red light,False,,Warning,False,0-15 Min,False
+2024-12-03,14:16,USA,M,72,37,Asian,Seat belt,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-06-09,15:01,USA,M,20,58,White,Seat belt,Equipment,True,Warrant,Warning,False,0-15 Min,False
+2025-07-25,01:35,USA,M,29,66,White,Red light,DUI,False,Consent,Warning,False,0-15 Min,False
+2025-01-11,17:30,USA,M,43,37,Hispanic,DUI,Seat belt,False,Consent,Citation,False,16-30 Min,False
+2025-02-02,20:07,Canada,M,33,71,White,Red light,Seat belt,False,,Warning,True,16-30 Min,False
+2025-01-02,08:27,USA,M,68,39,White,Red light,DUI,False,,Warning,False,16-30 Min,False
+2025-07-28,22:37,USA,M,54,45,White,Speeding,Equipment,False,,Citation,False,0-15 Min,False
+2025-09-17,22:24,USA,F,39,78,White,DUI,Speeding,False,,Citation,False,0-15 Min,False
+2025-09-04,05:35,USA,F,74,57,Black,Seat belt,Speeding,False,Consent,Citation,False,16-30 Min,False
+2025-09-27,19:32,USA,M,46,66,Hispanic,DUI,Speeding,False,Consent,Citation,False,0-15 Min,False
+2024-10-17,04:39,USA,F,31,24,White,DUI,Seat belt,False,Probable Cause,Citation,True,0-15 Min,False
+2025-08-26,07:11,USA,M,45,18,White,Speeding,Equipment,False,,Warning,False,0-15 Min,False
+2024-10-30,06:25,USA,F,22,49,White,Speeding,DUI,False,Consent,Arrest,False,16-30 Min,False
+2025-03-17,23:15,Canada,M,64,30,Black,Seat belt,Seat belt,True,Warrant,Warning,False,0-15 Min,False
+2025-06-06,20:20,USA,M,66,47,White,Equipment,DUI,False,Consent,Citation,True,0-15 Min,False
+2025-09-17,04:14,USA,F,47,40,White,Seat belt,Speeding,False,Consent,Citation,True,0-15 Min,False
+2025-02-08,07:04,USA,M,63,68,Black,Speeding,Seat belt,False,,Warning,False,30+ Min,False
+2025-09-07,18:03,UK,M,79,76,Black,Speeding,Seat belt,True,Consent,Warning,False,0-15 Min,False
+2025-08-23,20:50,USA,M,69,73,Black,Equipment,Equipment,True,Consent,Warning,False,30+ Min,False
+2025-05-14,00:41,USA,F,22,36,White,Equipment,DUI,False,,Warning,False,0-15 Min,False
+2025-01-28,10:22,USA,F,29,79,White,Speeding,Red light,False,Probable Cause,Warning,True,0-15 Min,False
+2025-07-28,14:49,Canada,M,33,49,White,Equipment,Seat belt,False,Probable Cause,Citation,False,16-30 Min,False
+2025-06-25,22:27,UK,M,43,47,White,Red light,Seat belt,False,,Warning,False,16-30 Min,False
+2025-01-15,14:22,USA,M,43,46,White,Seat belt,Red light,False,Consent,Warning,False,0-15 Min,False
+2025-05-05,17:54,UK,M,65,66,Black,DUI,Equipment,False,Consent,Citation,False,16-30 Min,False
+2025-03-18,00:25,Australia,M,38,62,White,Equipment,Equipment,False,,Citation,False,0-15 Min,False
+2025-08-14,06:12,Canada,M,56,46,Hispanic,Equipment,DUI,False,,Citation,False,0-15 Min,False
+2025-10-03,23:56,UK,F,53,47,White,Red light,Equipment,True,Probable Cause,Citation,True,16-30 Min,False
+2025-04-14,09:25,USA,M,50,33,White,Seat belt,Equipment,False,,Warning,False,0-15 Min,False
+2024-12-11,07:29,Canada,M,79,57,White,DUI,Red light,False,Consent,Warning,False,16-30 Min,False
+2025-08-04,05:16,USA,M,47,36,White,Seat belt,Equipment,False,Warrant,Warning,False,0-15 Min,False
+2025-06-24,20:29,USA,F,54,35,White,Seat belt,Seat belt,False,Probable Cause,Warning,False,0-15 Min,False
+2025-04-05,01:28,USA,F,40,18,White,Equipment,DUI,False,Consent,Citation,False,16-30 Min,False
+2025-05-10,18:30,USA,M,75,31,White,Equipment,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2025-07-19,09:25,Canada,M,27,68,White,Speeding,DUI,True,Probable Cause,Citation,True,16-30 Min,False
+2025-06-05,14:59,USA,M,71,64,White,Equipment,DUI,False,,Citation,False,16-30 Min,False
+2024-12-18,18:06,Canada,M,22,67,White,Red light,Speeding,False,Consent,Warning,False,30+ Min,False
+2025-04-17,12:21,Canada,M,53,19,White,Equipment,Red light,False,,Citation,False,16-30 Min,True
+2024-10-21,20:33,USA,M,51,71,White,Speeding,Red light,True,Consent,Warning,False,16-30 Min,False
+2025-08-19,22:39,USA,M,69,45,Hispanic,Equipment,Speeding,False,,Warning,False,16-30 Min,False
+2025-07-07,02:01,UK,M,48,66,White,Red light,DUI,True,Probable Cause,Citation,False,16-30 Min,False
+2024-12-06,02:10,Canada,M,27,67,White,Equipment,Red light,False,Warrant,Warning,False,0-15 Min,False
+2024-10-24,21:00,Canada,F,75,47,White,Equipment,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-07-07,20:20,Canada,M,36,55,White,Red light,Red light,False,Probable Cause,Citation,True,0-15 Min,False
+2025-03-26,00:47,Canada,M,75,68,White,Equipment,Red light,False,Consent,Warning,False,0-15 Min,False
+2025-03-05,19:05,UK,M,49,21,White,DUI,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-01-29,22:25,Canada,M,18,18,Hispanic,DUI,Equipment,True,Consent,Citation,False,0-15 Min,False
+2025-08-17,20:51,USA,M,73,25,Hispanic,DUI,Speeding,True,,Warning,False,0-15 Min,False
+2025-05-04,01:03,USA,F,22,46,Hispanic,Red light,Seat belt,False,Consent,Citation,False,30+ Min,False
+2025-10-02,06:02,USA,M,62,72,White,Equipment,Red light,False,Consent,Warning,False,0-15 Min,False
+2025-09-14,16:42,Canada,F,21,56,White,Red light,Red light,False,Probable Cause,Warning,False,16-30 Min,False
+2024-12-14,22:07,USA,M,33,20,Black,Speeding,DUI,False,Consent,Warning,False,0-15 Min,False
+2025-10-05,05:46,Canada,F,41,49,Asian,Equipment,Speeding,True,,Citation,False,16-30 Min,False
+2024-11-24,04:58,USA,M,33,27,White,Seat belt,Speeding,False,Probable Cause,Warning,False,16-30 Min,False
+2025-03-23,03:36,UK,M,72,27,Black,Equipment,Seat belt,False,Probable Cause,Warning,False,0-15 Min,False
+2025-01-25,07:06,USA,M,19,36,White,DUI,Speeding,False,Probable Cause,Citation,False,0-15 Min,False
+2025-07-23,07:05,USA,M,66,63,White,DUI,Red light,False,,Warning,False,0-15 Min,False
+2025-06-08,23:35,Canada,M,45,51,White,Seat belt,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-08-27,04:08,UK,M,49,77,Black,Equipment,Speeding,False,,Citation,False,0-15 Min,False
+2024-12-01,13:17,Australia,M,44,50,White,Seat belt,Speeding,True,Probable Cause,Warning,False,0-15 Min,False
+2025-05-02,15:22,USA,M,37,40,Hispanic,DUI,Speeding,True,Consent,Warning,False,0-15 Min,False
+2024-11-23,14:10,USA,M,41,72,Black,Seat belt,Equipment,False,,Warning,False,0-15 Min,False
+2025-05-30,03:56,UK,M,29,45,White,Red light,Equipment,False,,Warning,False,0-15 Min,False
+2024-12-26,19:38,USA,F,67,49,White,Seat belt,DUI,True,,Warning,False,0-15 Min,False
+2024-10-28,16:01,UK,M,52,67,Hispanic,DUI,Speeding,False,Consent,Citation,False,0-15 Min,False
+2025-08-06,16:15,USA,M,77,24,White,Equipment,Red light,False,,Warning,False,16-30 Min,False
+2025-09-13,04:38,USA,M,50,46,White,Seat belt,DUI,False,,Citation,False,16-30 Min,False
+2025-08-01,23:48,USA,M,50,25,White,Red light,DUI,False,Probable Cause,Warning,False,16-30 Min,False
+2025-10-05,13:55,UK,M,78,18,White,Seat belt,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2024-12-12,21:58,USA,M,68,74,White,Red light,Seat belt,False,Warrant,Warning,False,0-15 Min,False
+2025-07-04,06:32,USA,M,60,72,Hispanic,Equipment,Red light,True,Warrant,Citation,True,0-15 Min,False
+2025-06-29,02:02,Canada,M,54,20,Asian,DUI,Red light,False,,Citation,False,16-30 Min,False
+2025-06-18,19:43,USA,M,29,41,White,DUI,Speeding,False,,Warning,False,16-30 Min,False
+2025-06-03,23:52,Canada,M,20,40,Black,Seat belt,DUI,False,Probable Cause,Warning,False,16-30 Min,False
+2024-10-24,11:50,Canada,M,18,76,White,Red light,Speeding,False,Consent,Citation,False,16-30 Min,True
+2025-10-14,03:21,USA,F,50,78,Hispanic,Red light,Equipment,False,,Warning,False,16-30 Min,False
+2025-03-06,02:42,USA,M,57,25,Hispanic,Red light,Equipment,False,,Warning,False,0-15 Min,False
+2025-02-23,22:53,USA,F,27,71,Asian,Equipment,Red light,False,,Citation,False,0-15 Min,False
+2025-09-17,08:43,USA,M,60,74,White,Seat belt,Equipment,False,Probable Cause,Citation,False,0-15 Min,False
+2025-09-15,22:01,USA,M,61,64,White,Speeding,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2025-01-07,19:49,USA,M,46,54,White,Equipment,Red light,True,Probable Cause,Arrest,False,0-15 Min,False
+2025-04-30,15:26,Canada,M,30,20,White,Speeding,Speeding,False,,Citation,False,0-15 Min,False
+2025-04-30,03:20,USA,M,29,68,Black,Speeding,Equipment,False,,Citation,False,0-15 Min,False
+2025-01-21,20:41,USA,M,48,50,Hispanic,Seat belt,Equipment,False,,Citation,False,0-15 Min,False
+2025-05-06,09:36,USA,M,63,45,Asian,Equipment,Red light,True,Probable Cause,Warning,False,0-15 Min,False
+2025-03-20,03:14,USA,M,19,64,White,Equipment,Equipment,False,Consent,Arrest,False,16-30 Min,False
+2024-12-05,01:49,USA,M,78,25,White,DUI,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2025-09-03,13:29,USA,M,68,51,Hispanic,Red light,Equipment,False,Warrant,Warning,False,16-30 Min,False
+2024-12-29,22:29,USA,M,67,52,White,Equipment,Speeding,False,,Citation,False,0-15 Min,False
+2025-06-02,08:59,Canada,F,52,49,Black,Speeding,Equipment,True,Consent,Warning,False,0-15 Min,False
+2025-04-17,19:53,USA,F,40,41,Black,Seat belt,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2025-01-08,19:47,USA,M,34,31,White,Equipment,Seat belt,False,Probable Cause,Warning,False,30+ Min,False
+2024-11-11,17:09,USA,M,43,49,White,Seat belt,Equipment,False,Consent,Warning,False,16-30 Min,False
+2025-05-26,08:17,Canada,M,25,73,Black,Equipment,Equipment,False,,Warning,False,16-30 Min,False
+2025-07-15,23:49,USA,F,46,63,White,Speeding,Equipment,True,Probable Cause,Warning,False,16-30 Min,False
+2025-07-26,00:20,USA,M,43,60,Black,Speeding,Equipment,True,Consent,Citation,False,0-15 Min,False
+2025-03-18,17:42,USA,F,27,33,Asian,DUI,Equipment,True,Probable Cause,Warning,False,0-15 Min,False
+2025-09-14,16:39,USA,M,43,21,White,Red light,Red light,False,,Warning,True,16-30 Min,False
+2025-03-20,22:34,USA,F,79,69,White,Speeding,Equipment,False,Probable Cause,Warning,False,16-30 Min,False
+2024-11-03,15:29,Australia,F,51,54,White,Red light,Seat belt,False,Warrant,Citation,False,0-15 Min,False
+2025-10-15,20:28,USA,M,68,71,White,Speeding,Seat belt,False,Consent,Citation,False,16-30 Min,False
+2025-08-17,02:51,USA,M,58,38,White,Speeding,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2024-12-15,02:22,USA,F,24,31,White,Seat belt,Equipment,True,Consent,Citation,False,16-30 Min,False
+2025-05-13,14:55,Canada,M,21,48,White,DUI,Red light,True,,Warning,True,0-15 Min,False
+2025-07-24,06:13,USA,M,75,72,White,Equipment,Red light,False,,Warning,False,0-15 Min,False
+2025-01-16,02:54,USA,M,70,65,White,DUI,Equipment,False,Consent,Arrest,False,30+ Min,False
+2024-12-30,16:39,Canada,M,67,35,White,Seat belt,Seat belt,False,Warrant,Citation,False,0-15 Min,False
+2025-05-28,07:20,Canada,M,62,24,White,Equipment,Equipment,False,,Citation,False,16-30 Min,False
+2024-11-02,09:50,UK,M,28,27,White,Speeding,DUI,False,,Warning,False,0-15 Min,False
+2024-12-02,00:19,USA,M,46,24,White,Speeding,Speeding,False,Warrant,Citation,False,0-15 Min,False
+2025-07-31,12:01,UK,M,73,50,Hispanic,Red light,Seat belt,False,Probable Cause,Warning,False,0-15 Min,False
+2025-09-10,03:18,USA,M,53,40,Black,DUI,Equipment,False,Consent,Citation,False,0-15 Min,True
+2025-10-14,18:12,USA,M,42,38,White,Seat belt,Red light,True,Probable Cause,Citation,False,0-15 Min,False
+2025-05-04,10:28,USA,F,38,36,Asian,Equipment,Speeding,True,,Arrest,False,16-30 Min,True
+2024-10-17,14:53,USA,M,78,65,White,DUI,Speeding,False,Consent,Arrest,False,0-15 Min,False
+2025-03-27,07:00,USA,M,74,78,White,Speeding,Equipment,False,Consent,Citation,False,0-15 Min,False
+2024-12-01,01:20,Australia,F,53,36,White,Equipment,Speeding,False,Probable Cause,Citation,False,0-15 Min,False
+2024-11-28,08:47,USA,F,27,53,White,Equipment,DUI,True,Probable Cause,Warning,False,0-15 Min,False
+2025-06-08,12:18,UK,M,54,46,White,Speeding,Equipment,False,Consent,Arrest,False,0-15 Min,False
+2025-06-11,09:12,USA,M,26,77,White,Speeding,Seat belt,False,,Citation,False,0-15 Min,False
+2024-12-17,08:59,UK,M,41,35,White,Red light,Speeding,False,Consent,Citation,False,0-15 Min,False
+2024-11-11,20:57,USA,M,52,19,Black,Speeding,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-08-19,10:49,Canada,M,66,18,Asian,DUI,Red light,False,Probable Cause,Warning,False,16-30 Min,False
+2025-04-22,15:21,USA,M,52,64,White,Equipment,Equipment,False,Consent,Warning,False,16-30 Min,False
+2025-01-10,23:02,UK,M,65,22,Black,DUI,DUI,False,Consent,Citation,False,0-15 Min,False
+2025-01-20,18:54,Canada,M,53,37,White,Equipment,DUI,False,Warrant,Citation,False,0-15 Min,False
+2025-01-31,12:06,Australia,F,35,28,Asian,Speeding,Speeding,False,Consent,Citation,False,0-15 Min,False
+2025-07-11,01:53,USA,M,66,59,White,Speeding,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-06-30,06:10,USA,M,56,19,White,Seat belt,DUI,False,Probable Cause,Warning,False,0-15 Min,False
+2024-10-16,06:26,USA,F,49,20,White,Equipment,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-01-24,03:34,USA,F,41,40,White,Red light,Speeding,True,,Warning,False,0-15 Min,False
+2025-07-11,17:09,UK,F,40,72,White,Equipment,DUI,False,Warrant,Warning,False,16-30 Min,False
+2025-08-16,21:47,USA,M,79,29,White,Speeding,Red light,False,,Citation,False,0-15 Min,False
+2024-11-21,04:43,Australia,M,49,37,White,Red light,Speeding,True,Probable Cause,Citation,False,0-15 Min,False
+2025-08-10,22:21,USA,M,54,22,White,DUI,Equipment,True,,Citation,False,0-15 Min,False
+2025-08-16,22:53,USA,M,29,54,White,DUI,Red light,False,,Warning,False,16-30 Min,False
+2025-04-22,00:59,USA,F,66,55,Hispanic,Red light,Equipment,False,,Warning,False,0-15 Min,False
+2024-11-26,16:35,UK,F,72,47,Black,Equipment,DUI,False,,Warning,True,0-15 Min,False
+2025-06-25,14:24,USA,F,30,26,White,Equipment,Speeding,True,Consent,Warning,True,0-15 Min,False
+2025-02-25,21:43,UK,F,40,51,Black,Equipment,Seat belt,True,Consent,Warning,False,0-15 Min,False
+2025-04-08,04:58,USA,M,42,70,White,Seat belt,Equipment,False,,Warning,False,16-30 Min,False
+2025-03-02,00:04,USA,F,52,61,White,Seat belt,Speeding,False,Warrant,Citation,False,0-15 Min,False
+2025-04-23,03:34,USA,M,58,52,White,DUI,Speeding,False,Probable Cause,Arrest,False,0-15 Min,False
+2025-03-04,04:06,USA,M,47,69,White,Red light,Seat belt,False,Probable Cause,Arrest,False,16-30 Min,False
+2025-09-18,06:40,UK,F,34,75,Hispanic,Seat belt,Seat belt,False,,Citation,False,0-15 Min,True
+2025-01-17,00:46,Canada,F,66,39,Black,Equipment,Speeding,False,Probable Cause,Warning,False,30+ Min,False
+2025-01-03,02:24,UK,F,79,61,Hispanic,Red light,Equipment,False,,Citation,False,16-30 Min,False
+2025-05-19,12:38,USA,M,37,41,White,DUI,Seat belt,False,Consent,Warning,False,0-15 Min,False
+2025-03-11,13:17,USA,F,65,34,Hispanic,Red light,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2024-10-27,21:07,Canada,M,42,27,Hispanic,Speeding,DUI,False,,Citation,False,0-15 Min,True
+2025-03-25,13:15,USA,M,39,47,Black,Speeding,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2025-03-19,21:09,USA,F,30,73,Asian,Seat belt,Speeding,True,Warrant,Warning,False,0-15 Min,False
+2025-02-09,21:48,USA,M,76,76,Asian,DUI,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-01-27,08:44,Canada,M,36,63,Black,Speeding,DUI,True,Consent,Citation,False,0-15 Min,False
+2025-07-18,14:41,USA,M,66,40,White,Seat belt,Seat belt,False,,Warning,False,16-30 Min,False
+2025-01-30,04:55,UK,M,53,49,White,DUI,Seat belt,False,Probable Cause,Warning,False,16-30 Min,False
+2024-11-10,20:13,Australia,F,29,34,White,Speeding,Seat belt,False,,Warning,False,0-15 Min,False
+2025-10-16,10:16,Canada,F,78,67,White,Red light,Equipment,False,Consent,Citation,False,0-15 Min,False
+2025-10-14,08:55,Canada,M,58,68,White,Equipment,DUI,False,,Citation,False,30+ Min,False
+2025-09-08,06:16,USA,M,36,34,White,Seat belt,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2025-01-26,08:50,UK,M,29,31,White,Speeding,DUI,True,Probable Cause,Arrest,False,0-15 Min,False
+2025-01-21,20:44,USA,F,26,26,Hispanic,Equipment,Seat belt,False,Probable Cause,Citation,False,0-15 Min,False
+2025-05-19,13:07,USA,M,24,57,Hispanic,Seat belt,Speeding,False,Probable Cause,Warning,True,0-15 Min,False
+2025-02-26,23:51,Canada,M,45,19,White,Speeding,Speeding,True,Consent,Citation,False,0-15 Min,False
+2025-02-25,05:58,USA,M,31,62,White,Red light,DUI,False,,Warning,False,16-30 Min,False
+2024-11-13,23:57,USA,F,48,42,White,Equipment,Equipment,False,,Warning,False,16-30 Min,False
+2025-07-31,20:10,USA,M,69,56,Hispanic,Equipment,Red light,False,Probable Cause,Citation,False,30+ Min,False
+2025-02-11,19:35,UK,M,36,26,White,Equipment,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2025-03-06,12:19,USA,M,75,71,White,DUI,Equipment,True,Consent,Warning,False,0-15 Min,False
+2025-04-07,15:06,UK,F,64,39,White,Seat belt,Red light,False,Probable Cause,Citation,False,0-15 Min,False
+2025-03-28,16:29,Canada,M,33,60,White,DUI,DUI,True,Probable Cause,Citation,False,0-15 Min,False
+2025-02-13,03:12,Australia,M,70,63,Black,DUI,DUI,False,,Warning,True,0-15 Min,False
+2025-05-29,18:24,Australia,M,22,21,White,DUI,Speeding,False,,Warning,False,0-15 Min,False
+2025-06-29,08:33,Canada,F,52,43,White,Speeding,DUI,False,Warrant,Warning,False,0-15 Min,False
+2024-11-28,02:33,USA,M,29,75,White,Equipment,Speeding,False,,Citation,False,0-15 Min,False
+2025-04-03,16:27,USA,M,42,46,Hispanic,Speeding,Seat belt,True,Probable Cause,Warning,False,0-15 Min,False
+2024-11-07,00:40,UK,M,69,62,Black,Equipment,Seat belt,True,Probable Cause,Warning,False,0-15 Min,True
+2024-11-25,09:47,Canada,M,76,51,White,Speeding,Equipment,True,Warrant,Citation,False,0-15 Min,False
+2025-03-24,06:02,USA,F,38,40,Black,Equipment,Red light,False,Consent,Citation,False,0-15 Min,False
+2025-04-06,22:22,USA,M,53,54,White,Seat belt,Red light,True,Probable Cause,Warning,False,0-15 Min,False
+2025-06-03,14:06,USA,F,70,28,Black,Red light,Seat belt,False,Consent,Warning,True,0-15 Min,False
+2025-09-04,17:05,USA,M,40,23,White,Speeding,Seat belt,False,Consent,Warning,True,0-15 Min,False
+2025-08-23,06:41,Canada,M,33,35,Asian,Seat belt,Speeding,False,Probable Cause,Warning,True,0-15 Min,False
+2025-06-24,15:56,USA,M,74,38,White,Seat belt,Red light,True,,Citation,False,0-15 Min,False
+2025-08-11,05:35,USA,M,56,59,Hispanic,Red light,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2025-03-14,05:11,Canada,M,62,53,White,Speeding,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-09-12,17:22,USA,M,70,58,Asian,Speeding,DUI,False,Warrant,Citation,False,0-15 Min,False
+2025-05-07,04:23,USA,M,59,55,Black,DUI,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-04-03,18:15,USA,M,75,51,White,Seat belt,Speeding,True,Consent,Citation,False,0-15 Min,False
+2025-05-29,10:01,Canada,F,56,34,White,DUI,Red light,False,,Warning,False,0-15 Min,False
+2025-02-27,02:58,USA,M,31,54,Hispanic,DUI,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-04-04,06:44,Canada,F,48,42,Black,DUI,DUI,False,,Citation,False,30+ Min,False
+2024-10-19,19:34,Canada,F,75,55,White,Seat belt,Seat belt,False,,Warning,False,0-15 Min,False
+2025-01-09,21:41,USA,M,22,75,White,Red light,Speeding,False,Warrant,Warning,False,16-30 Min,True
+2025-06-13,18:40,USA,M,52,29,White,Seat belt,DUI,False,,Warning,True,0-15 Min,False
+2025-08-28,05:23,Australia,F,40,40,White,Equipment,Red light,False,Consent,Warning,False,0-15 Min,False
+2025-07-04,04:29,UK,M,46,70,Hispanic,DUI,Seat belt,False,Probable Cause,Citation,False,16-30 Min,False
+2025-01-28,04:17,USA,M,60,59,Black,Speeding,Equipment,False,Probable Cause,Citation,False,0-15 Min,False
+2025-02-28,01:14,USA,F,28,39,White,Equipment,Speeding,False,Consent,Citation,False,0-15 Min,False
+2025-02-16,14:31,USA,M,35,38,White,DUI,Equipment,False,Consent,Warning,False,0-15 Min,True
+2025-02-08,03:43,USA,M,64,44,Asian,Equipment,DUI,True,,Warning,False,0-15 Min,False
+2025-06-03,07:42,Canada,M,29,74,White,DUI,Seat belt,True,,Citation,False,0-15 Min,False
+2025-09-11,12:31,Canada,M,26,48,White,Speeding,Equipment,False,Consent,Warning,False,16-30 Min,False
+2025-01-23,23:29,USA,M,27,23,White,Red light,Speeding,False,,Citation,False,0-15 Min,False
+2024-12-03,16:15,USA,M,75,44,White,DUI,Seat belt,False,,Arrest,False,0-15 Min,False
+2025-03-12,23:09,USA,M,61,57,Black,Speeding,DUI,False,,Citation,False,16-30 Min,False
+2024-11-21,08:20,USA,M,34,51,White,Speeding,Speeding,False,,Citation,False,0-15 Min,False
+2025-07-21,00:28,USA,M,78,29,White,Red light,Equipment,True,Consent,Citation,False,0-15 Min,False
+2024-11-04,21:45,USA,F,55,62,Black,Red light,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-05-19,17:19,Canada,M,24,74,Asian,Speeding,Red light,True,Consent,Warning,False,16-30 Min,False
+2025-09-27,06:32,USA,M,63,70,White,Seat belt,Speeding,False,Probable Cause,Citation,False,0-15 Min,False
+2024-11-16,15:54,USA,M,30,24,Black,Seat belt,Seat belt,False,,Citation,False,0-15 Min,False
+2025-07-30,02:16,USA,F,57,27,White,Speeding,Red light,True,Consent,Citation,False,0-15 Min,True
+2024-11-17,15:05,Canada,M,59,62,White,Seat belt,Seat belt,False,Probable Cause,Arrest,False,16-30 Min,False
+2024-10-24,21:25,USA,M,26,34,White,Speeding,Equipment,False,Consent,Arrest,False,16-30 Min,False
+2025-04-27,05:54,USA,M,67,43,White,Speeding,Speeding,False,Probable Cause,Citation,False,0-15 Min,False
+2025-04-19,05:53,Canada,F,44,38,White,DUI,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-07-21,15:43,USA,F,75,45,White,DUI,Red light,False,Probable Cause,Citation,False,0-15 Min,False
+2025-03-03,08:11,Canada,M,19,79,Hispanic,Seat belt,Seat belt,True,Probable Cause,Warning,False,0-15 Min,False
+2025-03-01,05:58,Canada,M,22,75,Hispanic,Red light,Red light,True,,Warning,False,0-15 Min,False
+2024-12-20,23:40,USA,F,46,63,Black,DUI,Speeding,True,,Warning,False,16-30 Min,False
+2025-08-30,05:00,USA,M,54,19,Black,Red light,Equipment,False,Consent,Citation,True,30+ Min,False
+2025-02-06,20:07,UK,F,55,77,White,Seat belt,Equipment,False,Warrant,Citation,False,16-30 Min,False
+2025-08-02,19:39,UK,M,36,71,White,Seat belt,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-04-29,19:01,USA,M,25,60,White,Red light,Equipment,True,,Citation,False,0-15 Min,False
+2025-08-11,05:00,USA,M,65,18,White,Seat belt,DUI,False,Consent,Citation,False,0-15 Min,False
+2024-12-20,04:21,Canada,M,62,68,White,Speeding,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-03-10,04:41,USA,M,18,70,White,Equipment,Red light,False,Probable Cause,Warning,True,0-15 Min,False
+2024-12-07,16:31,USA,F,39,53,White,DUI,Equipment,False,,Citation,False,0-15 Min,False
+2024-12-27,05:47,USA,M,69,68,White,Seat belt,Speeding,False,,Warning,True,0-15 Min,False
+2025-04-11,17:07,Canada,M,34,43,White,Red light,Speeding,True,,Warning,False,0-15 Min,False
+2025-08-27,22:29,USA,M,24,46,White,Red light,Equipment,False,,Arrest,False,16-30 Min,True
+2025-08-07,20:21,USA,F,42,38,White,Seat belt,Seat belt,False,Consent,Citation,False,16-30 Min,False
+2025-09-23,14:33,USA,M,62,28,White,DUI,Speeding,False,Consent,Citation,False,0-15 Min,False
+2025-01-10,16:19,USA,M,21,57,White,Red light,Seat belt,False,,Warning,False,0-15 Min,False
+2025-07-29,13:27,Australia,M,53,28,Hispanic,DUI,DUI,False,Warrant,Warning,False,16-30 Min,False
+2025-05-31,21:10,USA,F,23,53,White,DUI,Speeding,False,Probable Cause,Citation,True,0-15 Min,False
+2025-01-06,03:23,Canada,F,77,66,White,Red light,Seat belt,False,Consent,Warning,False,0-15 Min,True
+2025-06-02,18:20,USA,F,48,76,White,Red light,Seat belt,False,,Warning,False,16-30 Min,False
+2025-08-01,08:04,UK,M,36,56,White,Red light,Red light,False,Consent,Warning,False,16-30 Min,False
+2024-11-27,08:58,Canada,F,78,57,White,Equipment,Equipment,False,,Arrest,False,0-15 Min,False
+2025-02-11,00:41,USA,M,61,52,White,DUI,DUI,False,Consent,Citation,False,0-15 Min,False
+2025-08-02,18:50,Canada,M,71,71,White,Red light,Equipment,False,Consent,Citation,False,16-30 Min,False
+2025-04-24,05:59,USA,M,56,51,White,DUI,DUI,False,Probable Cause,Citation,True,0-15 Min,False
+2025-06-18,09:05,Canada,M,44,72,White,Equipment,Red light,True,Probable Cause,Warning,False,0-15 Min,False
+2025-01-02,03:11,Canada,M,27,64,Hispanic,Speeding,Speeding,False,Probable Cause,Citation,False,0-15 Min,False
+2025-01-05,19:15,UK,F,43,41,White,Seat belt,Seat belt,False,Probable Cause,Warning,False,0-15 Min,False
+2025-06-07,14:40,USA,M,36,71,White,Speeding,Red light,False,,Warning,False,30+ Min,False
+2025-06-21,01:09,USA,F,56,39,White,Seat belt,Red light,False,Warrant,Citation,True,30+ Min,False
+2025-01-30,06:11,UK,M,79,22,Asian,Seat belt,Seat belt,False,Consent,Citation,False,16-30 Min,False
+2025-02-03,02:49,USA,F,20,73,Asian,Speeding,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-04-24,06:13,USA,F,62,50,Asian,Speeding,Equipment,False,Probable Cause,Warning,True,0-15 Min,False
+2025-03-21,00:21,Canada,M,30,75,White,Red light,DUI,True,,Warning,False,0-15 Min,False
+2025-02-14,21:38,USA,M,67,53,White,Seat belt,Red light,False,,Citation,False,0-15 Min,False
+2025-09-27,22:35,UK,M,45,64,White,Equipment,Seat belt,False,,Citation,False,0-15 Min,False
+2025-04-27,14:02,Canada,M,79,37,Black,Equipment,Red light,False,Probable Cause,Warning,False,0-15 Min,False
+2025-02-17,18:23,UK,M,75,36,Asian,Equipment,DUI,False,,Warning,False,16-30 Min,False
+2024-10-29,15:16,Canada,M,37,52,Hispanic,Equipment,Speeding,True,Warrant,Citation,False,16-30 Min,False
+2025-10-16,21:14,UK,M,45,69,Hispanic,Seat belt,Red light,False,,Citation,False,0-15 Min,False
+2025-09-19,08:24,UK,F,25,60,White,Speeding,Red light,True,Probable Cause,Citation,False,0-15 Min,False
+2025-07-05,03:03,USA,M,78,34,White,DUI,Seat belt,True,,Warning,False,16-30 Min,False
+2025-01-04,02:02,USA,M,58,79,White,Equipment,Speeding,True,Consent,Warning,False,0-15 Min,False
+2025-03-12,17:09,USA,M,56,76,Asian,DUI,Speeding,True,,Citation,False,0-15 Min,False
+2025-01-21,12:33,USA,M,18,62,White,Red light,Speeding,True,,Warning,False,0-15 Min,False
+2025-06-23,15:48,USA,M,20,60,White,Seat belt,Red light,False,,Citation,False,0-15 Min,False
+2024-12-23,15:01,Canada,F,30,51,Black,Seat belt,DUI,False,Consent,Warning,False,0-15 Min,False
+2025-10-08,02:21,USA,M,45,26,Black,DUI,Seat belt,False,Probable Cause,Citation,False,16-30 Min,False
+2024-10-29,04:24,USA,M,79,43,White,Equipment,DUI,False,Probable Cause,Warning,False,0-15 Min,False
+2025-02-19,17:00,UK,F,74,19,Hispanic,Seat belt,Speeding,False,,Citation,False,16-30 Min,False
+2025-02-04,20:27,UK,M,77,70,Black,Seat belt,Speeding,True,,Citation,False,16-30 Min,False
+2025-04-26,20:32,Canada,M,66,26,Black,Speeding,DUI,False,Probable Cause,Warning,False,0-15 Min,False
+2024-11-30,11:00,UK,F,42,26,White,Red light,DUI,False,,Citation,False,0-15 Min,False
+2025-02-11,23:25,USA,M,73,57,Hispanic,Red light,Seat belt,True,Consent,Warning,False,0-15 Min,False
+2025-05-22,08:18,USA,M,50,34,White,Equipment,Red light,False,,Citation,False,0-15 Min,False
+2025-06-08,03:21,USA,M,55,18,White,Red light,Red light,False,,Warning,True,0-15 Min,False
+2025-06-14,04:38,USA,M,70,42,White,Red light,Seat belt,False,,Warning,False,0-15 Min,False
+2024-10-21,00:17,UK,M,23,78,White,DUI,Red light,True,Consent,Warning,False,0-15 Min,False
+2025-05-26,00:59,Canada,M,75,60,White,Speeding,Equipment,False,Consent,Warning,False,0-15 Min,False
+2024-11-07,11:37,USA,M,61,57,Hispanic,Speeding,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-08-08,04:45,USA,M,62,59,Hispanic,Equipment,Seat belt,True,Probable Cause,Warning,False,16-30 Min,False
+2025-10-16,15:46,UK,M,49,42,White,Speeding,DUI,False,Consent,Warning,False,0-15 Min,False
+2024-12-31,10:03,USA,M,62,56,White,Seat belt,Speeding,False,Probable Cause,Warning,False,16-30 Min,False
+2025-10-06,15:03,USA,M,78,52,White,DUI,Red light,False,,Warning,False,0-15 Min,False
+2024-10-31,09:04,UK,M,64,20,White,Speeding,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-01-27,06:10,UK,F,38,67,Black,Red light,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2024-11-05,13:40,USA,M,33,54,Black,Seat belt,DUI,False,Consent,Warning,False,16-30 Min,False
+2025-02-10,09:42,Canada,M,71,61,White,Equipment,Speeding,False,Consent,Warning,False,0-15 Min,False
+2025-02-10,23:24,USA,M,38,61,White,Speeding,Speeding,True,Probable Cause,Warning,False,16-30 Min,False
+2025-06-27,13:46,USA,M,28,68,White,Equipment,Red light,False,Consent,Warning,False,0-15 Min,False
+2024-12-30,12:50,USA,F,77,47,White,Equipment,Seat belt,False,Consent,Citation,False,16-30 Min,False
+2025-05-13,18:09,Canada,M,54,55,Asian,Seat belt,Red light,False,Warrant,Citation,False,0-15 Min,False
+2025-01-14,02:00,USA,M,53,51,Black,Red light,DUI,True,Consent,Arrest,False,0-15 Min,False
+2025-03-23,00:29,USA,F,52,29,White,Equipment,Equipment,False,,Warning,True,16-30 Min,False
+2024-11-25,13:31,Canada,F,36,36,Hispanic,Equipment,Speeding,False,Probable Cause,Warning,False,0-15 Min,False
+2025-10-13,18:17,USA,M,37,54,White,Equipment,Red light,False,Consent,Warning,False,0-15 Min,False
+2025-03-27,10:00,USA,M,74,61,Black,Equipment,Equipment,False,Consent,Warning,False,0-15 Min,False
+2024-12-21,13:23,Australia,M,35,76,White,DUI,Red light,True,Probable Cause,Warning,False,0-15 Min,True
+2025-01-28,03:37,USA,M,64,76,White,Seat belt,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-07-04,03:18,Canada,F,58,66,Black,DUI,Equipment,False,,Arrest,True,16-30 Min,False
+2025-06-04,04:39,USA,M,66,78,White,Red light,Seat belt,True,,Citation,True,30+ Min,False
+2025-08-09,16:08,USA,M,31,34,White,Speeding,Speeding,False,Warrant,Citation,False,16-30 Min,True
+2025-05-03,03:28,Australia,M,32,27,White,DUI,Speeding,False,,Citation,False,16-30 Min,False
+2025-02-28,19:11,Canada,F,48,74,Black,Speeding,Red light,False,,Citation,False,0-15 Min,False
+2025-06-22,01:53,USA,M,18,72,Black,Equipment,Seat belt,False,Consent,Warning,False,0-15 Min,False
+2025-05-29,04:25,USA,F,70,66,White,Red light,Red light,False,Consent,Warning,False,0-15 Min,False
+2025-01-13,04:33,USA,M,71,64,Black,DUI,Speeding,False,,Warning,False,16-30 Min,False
+2024-10-26,22:24,USA,F,71,29,White,Seat belt,Seat belt,False,Probable Cause,Arrest,False,16-30 Min,False
+2025-10-02,22:38,USA,M,20,79,White,Equipment,Red light,False,,Citation,False,0-15 Min,False
+2024-11-23,01:51,Canada,M,33,33,White,Seat belt,Speeding,True,Consent,Warning,False,0-15 Min,False
+2025-05-21,01:37,UK,M,40,41,Hispanic,Red light,Seat belt,False,,Warning,False,16-30 Min,False
+2024-11-29,09:12,USA,F,74,36,White,Seat belt,Equipment,False,Consent,Warning,False,0-15 Min,True
+2025-06-19,06:32,UK,F,28,25,Hispanic,Speeding,Seat belt,False,Consent,Citation,False,0-15 Min,False
+2025-09-26,13:45,USA,F,29,48,White,Red light,DUI,False,Probable Cause,Warning,False,16-30 Min,False
+2025-09-28,13:14,USA,F,27,38,Asian,Seat belt,Red light,False,Consent,Warning,False,0-15 Min,False
+2025-03-21,10:56,UK,F,49,34,White,DUI,Speeding,False,,Citation,True,30+ Min,False
+2025-08-28,12:08,USA,M,33,40,White,Speeding,Speeding,True,Warrant,Warning,False,16-30 Min,False
+2025-02-15,01:56,Canada,M,25,54,White,Speeding,Equipment,False,Probable Cause,Citation,False,16-30 Min,False
+2025-08-09,01:58,Canada,F,55,71,White,Red light,Speeding,False,,Warning,False,0-15 Min,False
+2025-10-04,10:16,USA,M,29,33,White,Speeding,Seat belt,False,Consent,Warning,False,0-15 Min,False
+2025-06-17,03:26,USA,M,41,23,Black,Equipment,DUI,False,Consent,Warning,False,16-30 Min,False
+2025-09-28,09:45,Australia,F,45,25,White,Red light,DUI,False,Warrant,Warning,True,16-30 Min,False
+2025-08-24,09:47,USA,M,70,42,Black,Equipment,DUI,False,,Warning,False,0-15 Min,False
+2024-12-04,23:58,USA,M,25,35,Black,Seat belt,Speeding,False,,Citation,False,0-15 Min,False
+2025-06-04,02:19,UK,M,75,42,White,Equipment,Red light,False,,Arrest,False,0-15 Min,False
+2025-01-20,12:13,USA,M,45,29,Black,DUI,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-09-25,03:52,Canada,M,53,32,White,DUI,Seat belt,True,Consent,Warning,False,0-15 Min,False
+2025-09-26,01:58,UK,F,43,76,White,Speeding,Red light,False,Consent,Warning,False,0-15 Min,False
+2024-11-15,04:08,USA,M,25,43,White,Speeding,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-01-25,18:16,Canada,F,75,58,Black,DUI,Equipment,False,,Warning,False,0-15 Min,False
+2025-03-27,22:11,USA,M,77,62,Asian,Equipment,Seat belt,True,Probable Cause,Warning,False,0-15 Min,False
+2025-01-04,15:48,USA,F,67,43,White,Equipment,Equipment,True,,Citation,False,16-30 Min,False
+2025-04-02,08:48,USA,F,45,64,Asian,Equipment,DUI,False,,Warning,False,0-15 Min,False
+2025-09-18,15:55,USA,M,45,49,White,DUI,Seat belt,True,,Citation,False,0-15 Min,False
+2025-08-09,05:13,USA,F,54,27,White,DUI,Equipment,False,Consent,Warning,False,0-15 Min,False
+2025-02-28,00:36,USA,M,58,33,White,Red light,DUI,False,Probable Cause,Citation,False,0-15 Min,False
+2025-04-16,11:45,USA,F,53,24,Black,Seat belt,DUI,False,,Warning,False,16-30 Min,False
+2025-05-12,17:26,USA,F,44,34,White,Equipment,Seat belt,True,Probable Cause,Citation,False,0-15 Min,False
+2025-08-14,16:51,USA,M,71,40,White,Red light,Equipment,False,Probable Cause,Warning,False,0-15 Min,False
+2025-05-11,16:45,USA,F,34,43,Hispanic,Red light,DUI,True,Probable Cause,Arrest,False,0-15 Min,False
+2025-05-03,08:34,USA,M,26,38,White,Speeding,Red light,True,Probable Cause,Citation,False,0-15 Min,False
+2024-12-15,19:01,USA,M,50,39,Hispanic,Speeding,Seat belt,False,Consent,Warning,False,0-15 Min,False
+2025-06-15,03:25,UK,F,70,75,White,Equipment,Equipment,False,Probable Cause,Citation,True,16-30 Min,False
+2025-08-05,07:43,USA,M,37,24,White,Speeding,Speeding,False,Consent,Citation,False,0-15 Min,False
+2025-03-24,14:55,USA,F,30,31,Hispanic,Red light,Equipment,False,,Citation,False,16-30 Min,False
+2025-08-04,17:16,USA,M,45,32,White,Red light,Red light,False,Probable Cause,Citation,False,0-15 Min,False
+2025-01-15,05:12,USA,M,65,70,White,DUI,Speeding,False,Probable Cause,Citation,False,0-15 Min,False
+2025-08-30,05:14,UK,M,46,24,White,Seat belt,Equipment,False,Warrant,Warning,False,0-15 Min,False
+2025-02-24,03:47,Canada,M,30,26,White,DUI,Equipment,False,Probable Cause,Citation,False,0-15 Min,False
+2024-10-16,05:07,Canada,M,63,68,Asian,Speeding,Red light,True,,Warning,False,16-30 Min,False
+2025-09-20,01:37,Canada,M,52,65,Hispanic,Speeding,Red light,False,,Citation,False,0-15 Min,False
+2025-03-18,07:21,USA,F,78,25,White,Speeding,Equipment,True,,Warning,True,0-15 Min,False
+2024-12-17,21:38,USA,M,23,67,Asian,DUI,Speeding,False,,Warning,False,0-15 Min,False
+2025-02-07,18:11,USA,M,35,76,White,Equipment,Red light,False,,Arrest,False,16-30 Min,False
+2025-01-10,06:43,USA,M,68,40,Black,Seat belt,Seat belt,False,,Arrest,False,0-15 Min,False
+2024-12-23,02:09,USA,F,22,46,Asian,Speeding,Equipment,False,,Citation,False,0-15 Min,False
+2025-05-13,06:31,Canada,M,64,35,White,Red light,Speeding,False,Probable Cause,Warning,False,16-30 Min,False
+2025-10-14,07:57,USA,M,42,48,White,Red light,Speeding,True,Consent,Warning,False,0-15 Min,False
+2025-01-08,09:51,USA,M,19,47,White,Equipment,Equipment,False,Consent,Citation,False,16-30 Min,False
+2025-01-04,06:29,USA,M,27,69,White,DUI,Speeding,False,Warrant,Citation,False,0-15 Min,False
+2025-08-06,22:56,USA,F,73,56,Black,Speeding,Red light,False,,Arrest,False,0-15 Min,False
+2025-03-04,11:31,Canada,M,47,52,White,Speeding,Speeding,True,Probable Cause,Citation,True,16-30 Min,False
+2025-05-12,22:10,Canada,F,67,35,White,Seat belt,Seat belt,False,Consent,Arrest,False,0-15 Min,False
+2025-02-09,21:59,Canada,M,76,76,White,Equipment,Speeding,False,,Warning,False,0-15 Min,False
+2025-04-10,12:40,Canada,M,62,59,White,Equipment,DUI,False,Warrant,Arrest,True,0-15 Min,False
+2024-11-20,06:44,USA,M,22,56,White,Red light,Speeding,False,Probable Cause,Citation,False,0-15 Min,False
+2025-08-13,04:35,Canada,M,72,34,Black,Speeding,Equipment,False,,Warning,False,16-30 Min,False
+2025-10-11,12:00,USA,M,73,31,Black,Seat belt,Seat belt,False,Probable Cause,Warning,False,16-30 Min,True
+2025-05-06,20:00,USA,M,50,48,White,DUI,Red light,False,,Citation,False,0-15 Min,False
+2025-09-19,10:46,USA,F,71,41,White,Red light,DUI,True,,Arrest,False,0-15 Min,False
+2025-08-30,23:23,USA,M,18,52,White,DUI,DUI,False,Probable Cause,Citation,False,16-30 Min,False
+2025-10-15,13:38,USA,F,35,61,Black,Speeding,Seat belt,True,Consent,Warning,False,0-15 Min,True
+2025-05-12,13:09,UK,F,49,77,White,Equipment,Red light,False,Probable Cause,Arrest,False,0-15 Min,False
+2024-11-22,03:48,USA,M,64,62,White,Speeding,Red light,False,Warrant,Warning,False,16-30 Min,True
+2024-11-02,00:23,USA,M,66,51,Hispanic,DUI,Equipment,False,Warrant,Warning,False,0-15 Min,False
